@@ -1,4 +1,4 @@
-# Pulih always-on server
+# Always-on server (MediLink FYP edition or Pulih)
 
 This runs a full Pulih clinic node on a small cloud server, so it keeps
 working when your laptop is closed. Patients reach it over the internet.
@@ -45,16 +45,22 @@ In the Cloudflare dashboard:
 
 ## 3. Install
 
-SSH into the server, then run:
+SSH into the server.
+
+**MediLink, for the final presentation** (branch `medilink-fyp`): the cloud mirror is set with the `medilink_app` connection string from Supabase. Go to **Connect → Session pooler** and put in the role's password.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yashhgill/Medilink/main/deploy/server/install.sh -o install.sh
-sudo CLINIC_ID=harnova CLINIC_NAME="Klinik HarNova" PUBLIC_HOST=clinic.harnova.my \
-     CF_TUNNEL_TOKEN='<paste token>' bash install.sh
+curl -fsSL https://raw.githubusercontent.com/yashhgill/Medilink/medilink-fyp/deploy/server/install.sh -o install.sh
+sudo BRANCH=medilink-fyp CLINIC_ID=melaka CLINIC_NAME="Klinik Melaka" PUBLIC_HOST=clinic.harnova.my \
+     CF_TUNNEL_TOKEN='<tunnel token>' \
+     CLOUD_DATABASE_URL='postgresql://medilink_app.<project-ref>:<password>@aws-0-ap-northeast-2.pooler.supabase.com:5432/postgres' \
+     bash install.sh
 sudo tailscale up        # open the link it prints and sign in
 ```
 
-The install takes about 10 minutes the first time, most of it building the interface.
+**Pulih** (branch `main`): leave out `BRANCH` and `CLOUD_DATABASE_URL`. The cloud key is pasted in the app instead (step 5).
+
+The first install takes about 10 minutes, most of it building the interface.
 
 ## 4. First-run set-up
 
@@ -66,7 +72,7 @@ The install takes about 10 minutes the first time, most of it building the inter
    - Open `http://<server name>:8001/kiosk`.
    - Add it to the home screen.
 
-## 5. Connect the cloud mirror
+## 5. Connect the cloud mirror (Pulih only)
 
 1. In Supabase SQL editor, run:
 

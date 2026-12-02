@@ -20,6 +20,8 @@
 #
 #  Optional, same line:
 #    CF_TUNNEL_TOKEN=...   Cloudflare Tunnel token (else add it later: see README)
+#    CLOUD_DATABASE_URL=... MediLink FYP edition: Supabase session-pooler URL for
+#                          the medilink_app role (Pulih uses an in-app key instead)
 #    BRANCH=main           git branch to deploy (medilink-fyp for the FYP edition)
 #    PORT=8001
 #
@@ -85,7 +87,8 @@ if [ ! -f "$ENVF" ]; then
   cat > "$ENVF" <<EOF
 # Pulih clinic node: $CLINIC_NAME. Generated $(date -Is). Back this file up:
 # without IC_ENCRYPTION_KEY the stored identity card numbers cannot be read.
-DEPLOYMENT_MODE=standalone
+DEPLOYMENT_MODE=${CLOUD_DATABASE_URL:+networked}
+CLOUD_DATABASE_URL=${CLOUD_DATABASE_URL:-}
 IS_CLOUD_NODE=false
 FACILITY_ID=$CLINIC_ID
 CLINIC_NAME=$CLINIC_NAME
@@ -176,8 +179,8 @@ cat <<EOF
    2. On your laptop (Tailscale on) open  http://$(hostname):$PORT
       and complete the first-run set-up: clinic details and admin account.
    3. Patients: https://${PUBLIC_HOST:-<your tunnel hostname>}
-   4. Cloud mirror: Clinic settings → Cloud backup, paste the mlk1. key
-      issued for clinic id "$CLINIC_ID".
+   4. Cloud mirror: MediLink FYP edition uses CLOUD_DATABASE_URL in $ENVF;
+      Pulih: Clinic settings → Cloud backup, paste the mlk1. key for "$CLINIC_ID".
 
   Secrets: $ENVF   Data: $DATA   Backups: $DATA/backups (nightly)
   Update later with:  sudo pulih-update
