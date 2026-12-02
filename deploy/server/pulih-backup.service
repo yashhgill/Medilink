@@ -1,0 +1,6 @@
+[Unit]
+Description=Pulih nightly backup
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/pulih-backup
