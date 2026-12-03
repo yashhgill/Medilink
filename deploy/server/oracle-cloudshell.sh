@@ -15,6 +15,9 @@
 set -euo pipefail
 C="${COMPARTMENT:-${OCI_TENANCY:?Run this in Oracle Cloud Shell}}"
 NAME=medilink-server
+# SHAPE=VM.Standard.E2.1.Micro uses the small always-free AMD server (1 GB);
+# the interface is then built here in Cloud Shell and copied across.
+SHAPE="${SHAPE:-VM.Standard.A1.Flex}"
 BRANCH="${BRANCH:-medilink-fyp}"
 CLINIC_ID="${CLINIC_ID:-melaka}"
 CLINIC_NAME="${CLINIC_NAME:-Klinik Melaka}"
@@ -47,17 +50,18 @@ if [ -z "$SUB" ] || [ "$SUB" = null ]; then
 fi
 echo "   network ready (only SSH is open; the server's own firewall closes the rest)"
 
-say "3. Server (Always Free Ampere, 2 OCPU, 12 GB, Ubuntu 24.04)"
+say "3. Server ($SHAPE, Ubuntu 24.04)"
 ID=$(q compute instance list -c "$C" --display-name "$NAME" --lifecycle-state RUNNING --query 'data[0].id')
 if [ -z "$ID" ] || [ "$ID" = null ]; then
   IMG=$(oci compute image list -c "$C" --operating-system "Canonical Ubuntu" --operating-system-version "24.04" \
-        --shape VM.Standard.A1.Flex --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
+        --shape "$SHAPE" --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
   ADS=$(oci iam availability-domain list -c "$C" --query 'data[*].name' --raw-output | tr -d '[]", ' | grep .)
+  CFG=(); [ "$SHAPE" = VM.Standard.A1.Flex ] && CFG=(--shape-config '{"ocpus":2,"memoryInGBs":12}')
   for try in $(seq 1 60); do
     for AD in $ADS; do
       echo "   trying $AD (attempt $try)"
       if ID=$(oci compute instance launch -c "$C" --availability-domain "$AD" --display-name "$NAME" \
-            --shape VM.Standard.A1.Flex --shape-config '{"ocpus":2,"memoryInGBs":12}' \
+            --shape "$SHAPE" "${CFG[@]}" \
             --image-id "$IMG" --subnet-id "$SUB" --assign-public-ip true --boot-volume-size-in-gbs 50 \
             --ssh-authorized-keys-file ~/.ssh/medilink.pub --wait-for-state RUNNING \
             --query data.id --raw-output 2>/tmp/launch.err); then break 2; fi
@@ -77,12 +81,26 @@ for _ in $(seq 1 60); do
   sleep 5
 done
 
+EXTRA=""
+if [ "$SHAPE" != VM.Standard.A1.Flex ]; then
+  say "4b. Building the interface here (the small server has too little memory)"
+  KT=$(ssh -i ~/.ssh/medilink ubuntu@"$IP" "sudo grep -s '^KIOSK_TOKEN=' /etc/pulih/pulih.env | cut -d= -f2-" || true)
+  [ -n "$KT" ] || KT=$(head -c 36 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | head -c 48)
+  rm -rf ~/medilink-build && git clone -q --depth 1 -b "$BRANCH" https://github.com/yashhgill/Medilink.git ~/medilink-build
+  ( cd ~/medilink-build/frontend && npm install --legacy-peer-deps --no-audit --no-fund --loglevel=error >/dev/null \
+    && REACT_APP_BACKEND_URL="" REACT_APP_KIOSK_TOKEN="$KT" GENERATE_SOURCEMAP=false npx craco build >/dev/null )
+  tar -czf ~/medilink-static.tgz -C ~/medilink-build/frontend/build .
+  scp -q -i ~/.ssh/medilink ~/medilink-static.tgz ubuntu@"$IP":/tmp/medilink-static.tgz
+  EXTRA="PREBUILT_STATIC=/tmp/medilink-static.tgz KIOSK_TOKEN=$KT"
+  echo "   built and copied"
+fi
+
 say "5. Installing MediLink on the server (about 10 minutes)"
 echo "   It will ask for two things. Paste each one and press Enter (nothing shows as you paste):"
 echo "   - the Cloudflare tunnel token"
 echo "   - the Supabase session-pooler URL for medilink_app"
 ssh -tt -i ~/.ssh/medilink ubuntu@"$IP" \
   "curl -fsSL https://raw.githubusercontent.com/yashhgill/Medilink/$BRANCH/deploy/server/install.sh -o install.sh && \
-   sudo ASK_SECRETS=1 BRANCH=$BRANCH CLINIC_ID=$CLINIC_ID CLINIC_NAME='$CLINIC_NAME' PUBLIC_HOST=$PUBLIC_HOST bash install.sh" </dev/tty
+   sudo $EXTRA ASK_SECRETS=1 BRANCH=$BRANCH CLINIC_ID=$CLINIC_ID CLINIC_NAME='$CLINIC_NAME' PUBLIC_HOST=$PUBLIC_HOST bash install.sh" </dev/tty
 
 say "Done. Connect later with:  ssh -i ~/.ssh/medilink ubuntu@$IP"

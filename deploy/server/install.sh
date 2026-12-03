@@ -63,12 +63,12 @@ export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
 apt-get install -y -qq git curl ca-certificates gnupg sqlite3 ufw unattended-upgrades \
   python3 python3-venv python3-dev build-essential libpq-dev >/dev/null
-if ! command -v node >/dev/null || [ "$(node -v | cut -c2- | cut -d. -f1)" -lt 20 ]; then
+if [ -z "${PREBUILT_STATIC:-}" ] && { ! command -v node >/dev/null || [ "$(node -v | cut -c2- | cut -d. -f1)" -lt 20 ]; }; then
   curl -fsSL https://deb.nodesource.com/setup_20.x | bash - >/dev/null
   apt-get install -y -qq nodejs >/dev/null
 fi
 dpkg-reconfigure -f noninteractive unattended-upgrades >/dev/null 2>&1 || true
-ok "python $(python3 --version | cut -d' ' -f2), node $(node -v)"
+ok "python $(python3 --version | cut -d' ' -f2)"
 
 # Small servers run out of memory building the interface; add swap once.
 if [ "$(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo)" -lt 3500 ] && ! swapon --show | grep -q /swapfile; then
@@ -106,7 +106,7 @@ CLINIC_NAME=$CLINIC_NAME
 JWT_SECRET=$(gen)
 IC_ENCRYPTION_KEY=$FERNET
 IC_INDEX_KEY=$(gen)
-KIOSK_TOKEN=$(gen)
+KIOSK_TOKEN=${KIOSK_TOKEN:-$(gen)}
 MEDILINK_DATA_DIR=$DATA
 HARNOVA_DATA_DIR=$DATA
 UPLOAD_DIR=$DATA/uploads
@@ -122,13 +122,19 @@ fi
 chmod 600 "$ENVF"; chown root:pulih "$ENVF"; chmod 640 "$ENVF"
 # The clinic database's own cloud key (cloud.json) lives in $DATA, owner-only.
 
+if [ -n "${PREBUILT_STATIC:-}" ] && [ -f "$PREBUILT_STATIC" ]; then
+  say "4. Interface (built elsewhere, copied in)"
+  rm -rf "$APP/backend/static" && mkdir -p "$APP/backend/static"
+  tar -xzf "$PREBUILT_STATIC" -C "$APP/backend/static"
+else
 say "4. Building the interface (a few minutes the first time)"
-KIOSK=$(grep '^KIOSK_TOKEN=' "$ENVF" | cut -d= -f2-)
-( cd "$APP/frontend"
-  npm install --legacy-peer-deps --no-audit --no-fund --loglevel=error >/dev/null
-  REACT_APP_BACKEND_URL="" REACT_APP_KIOSK_TOKEN="$KIOSK" GENERATE_SOURCEMAP=false \
-    NODE_OPTIONS=--max-old-space-size=2048 npx craco build >/dev/null )
-rm -rf "$APP/backend/static" && cp -R "$APP/frontend/build" "$APP/backend/static"
+  KIOSK=$(grep '^KIOSK_TOKEN=' "$ENVF" | cut -d= -f2-)
+  ( cd "$APP/frontend"
+    npm install --legacy-peer-deps --no-audit --no-fund --loglevel=error >/dev/null
+    REACT_APP_BACKEND_URL="" REACT_APP_KIOSK_TOKEN="$KIOSK" GENERATE_SOURCEMAP=false \
+      NODE_OPTIONS=--max-old-space-size=2048 npx craco build >/dev/null )
+  rm -rf "$APP/backend/static" && cp -R "$APP/frontend/build" "$APP/backend/static"
+fi
 chown -R pulih:pulih "$DATA"
 ok "interface built"
 
