@@ -45,6 +45,17 @@ say(){ printf "\n\033[1;36m%s\033[0m\n" "$*"; }
 ok(){  printf "  \033[0;32mOK\033[0m   %s\n" "$*"; }
 
 [ "$(id -u)" = 0 ] || { echo "Run as root (sudo)."; exit 1; }
+
+# Secrets can be passed in the environment, or typed (hidden) when asked.
+# ASK_SECRETS=1 asks for any that are missing. Nothing typed is echoed or logged.
+if [ "${ASK_SECRETS:-0}" = 1 ] && [ -t 0 ]; then
+  if [ -z "${CF_TUNNEL_TOKEN:-}" ]; then
+    read -rsp "Paste the Cloudflare tunnel token (hidden), then Enter: " CF_TUNNEL_TOKEN; echo
+  fi
+  if [ -z "${CLOUD_DATABASE_URL:-}" ] && [ "${BRANCH:-main}" = medilink-fyp ]; then
+    read -rsp "Paste the Supabase session-pooler URL for medilink_app (hidden), then Enter: " CLOUD_DATABASE_URL; echo
+  fi
+fi
 [[ "$CLINIC_ID" =~ ^[a-z0-9][a-z0-9-]{1,40}$ ]] || { echo "CLINIC_ID: lower-case letters, digits and - only."; exit 1; }
 
 say "1. System packages"
