@@ -23,7 +23,7 @@ say(){ printf "\n\033[1;36m%s\033[0m\n" "$*"; }
 q(){ oci "$@" --raw-output 2>/dev/null || true; }
 
 say "1. SSH key"
-[ -f ~/.ssh/medilink ] || ssh-keygen -t ed25519 -f ~/.ssh/medilink -N "" -q
+[ -f ~/.ssh/medilink ] || ssh-keygen -t rsa -b 4096 -f ~/.ssh/medilink -N "" -q
 echo "   ~/.ssh/medilink"
 
 say "2. Network"
