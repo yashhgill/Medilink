@@ -17,7 +17,7 @@ C="${COMPARTMENT:-${OCI_TENANCY:?Run this in Oracle Cloud Shell}}"
 NAME=medilink-server
 # SHAPE=VM.Standard.E2.1.Micro uses the small always-free AMD server (1 GB);
 # the interface is then built here in Cloud Shell and copied across.
-SHAPE="${SHAPE:-VM.Standard.A1.Flex}"
+SHAPE="${SHAPE:-VM.Standard.A1.Flex VM.Standard.E2.1.Micro}"
 BRANCH="${BRANCH:-medilink-fyp}"
 CLINIC_ID="${CLINIC_ID:-melaka}"
 CLINIC_NAME="${CLINIC_NAME:-Klinik Melaka}"
@@ -50,27 +50,33 @@ if [ -z "$SUB" ] || [ "$SUB" = null ]; then
 fi
 echo "   network ready (only SSH is open; the server's own firewall closes the rest)"
 
-say "3. Server ($SHAPE, Ubuntu 24.04)"
+say "3. Server (Ubuntu 24.04; trying: $SHAPE)"
 ID=$(q compute instance list -c "$C" --display-name "$NAME" --lifecycle-state RUNNING --query 'data[0].id')
 if [ -z "$ID" ] || [ "$ID" = null ]; then
-  IMG=$(oci compute image list -c "$C" --operating-system "Canonical Ubuntu" --operating-system-version "24.04" \
-        --shape "$SHAPE" --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
   ADS=$(oci iam availability-domain list -c "$C" --query 'data[*].name' --raw-output | tr -d '[]", ' | grep .)
-  CFG=(); [ "$SHAPE" = VM.Standard.A1.Flex ] && CFG=(--shape-config '{"ocpus":2,"memoryInGBs":12}')
-  for try in $(seq 1 60); do
-    for AD in $ADS; do
-      echo "   trying $AD (attempt $try)"
-      if ID=$(oci compute instance launch -c "$C" --availability-domain "$AD" --display-name "$NAME" \
-            --shape "$SHAPE" "${CFG[@]}" \
-            --image-id "$IMG" --subnet-id "$SUB" --assign-public-ip true --boot-volume-size-in-gbs 50 \
-            --ssh-authorized-keys-file ~/.ssh/medilink.pub --wait-for-state RUNNING \
-            --query data.id --raw-output 2>/tmp/launch.err); then break 2; fi
-      if grep -qi "capacity" /tmp/launch.err; then echo "   Oracle is out of capacity there; retrying"
-      elif grep -qi "TooManyRequests\|\"status\": 429" /tmp/launch.err; then echo "   Oracle asked us to slow down; waiting"
-      else cat /tmp/launch.err; exit 1; fi
+  # Try each requested shape in turn every round; take whichever has room first.
+  for try in $(seq 1 90); do
+    for SH in $SHAPE; do
+      IMG=$(oci compute image list -c "$C" --operating-system "Canonical Ubuntu" --operating-system-version "24.04" \
+            --shape "$SH" --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
+      CFG=(); [ "$SH" = VM.Standard.A1.Flex ] && CFG=(--shape-config '{"ocpus":2,"memoryInGBs":12}')
+      for AD in $ADS; do
+        echo "   $(date +%H:%M) trying $SH in $AD (round $try)"
+        if ID=$(oci compute instance launch -c "$C" --availability-domain "$AD" --display-name "$NAME" \
+              --shape "$SH" "${CFG[@]}" \
+              --image-id "$IMG" --subnet-id "$SUB" --assign-public-ip true --boot-volume-size-in-gbs 50 \
+              --ssh-authorized-keys-file ~/.ssh/medilink.pub --wait-for-state RUNNING \
+              --query data.id --raw-output 2>/tmp/launch.err); then SHAPE=$SH; break 3; fi
+        if grep -qi "capacity" /tmp/launch.err; then echo "      no room yet"
+        elif grep -qi "TooManyRequests\|\"status\": 429" /tmp/launch.err; then echo "      Oracle asked us to slow down"
+        else cat /tmp/launch.err; exit 1; fi
+      done
     done
     sleep 120
   done
+  [ -n "${ID:-}" ] && [ "$ID" != null ] || { echo "No capacity after many tries. Run this script again later."; exit 1; }
+else
+  SHAPE=$(oci compute instance get --instance-id "$ID" --query 'data.shape' --raw-output)
 fi
 IP=$(oci compute instance list-vnics --instance-id "$ID" --query 'data[0]."public-ip"' --raw-output)
 echo "   $NAME is running at $IP"
