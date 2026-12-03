@@ -53,7 +53,7 @@ if [ -z "$ID" ] || [ "$ID" = null ]; then
   IMG=$(oci compute image list -c "$C" --operating-system "Canonical Ubuntu" --operating-system-version "24.04" \
         --shape VM.Standard.A1.Flex --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
   ADS=$(oci iam availability-domain list -c "$C" --query 'data[*].name' --raw-output | tr -d '[]", ' | grep .)
-  for try in $(seq 1 30); do
+  for try in $(seq 1 60); do
     for AD in $ADS; do
       echo "   trying $AD (attempt $try)"
       if ID=$(oci compute instance launch -c "$C" --availability-domain "$AD" --display-name "$NAME" \
@@ -61,10 +61,11 @@ if [ -z "$ID" ] || [ "$ID" = null ]; then
             --image-id "$IMG" --subnet-id "$SUB" --assign-public-ip true --boot-volume-size-in-gbs 50 \
             --ssh-authorized-keys-file ~/.ssh/medilink.pub --wait-for-state RUNNING \
             --query data.id --raw-output 2>/tmp/launch.err); then break 2; fi
-      grep -qi "capacity" /tmp/launch.err || { cat /tmp/launch.err; exit 1; }
-      echo "   Oracle is out of capacity there; retrying"
+      if grep -qi "capacity" /tmp/launch.err; then echo "   Oracle is out of capacity there; retrying"
+      elif grep -qi "TooManyRequests\|\"status\": 429" /tmp/launch.err; then echo "   Oracle asked us to slow down; waiting"
+      else cat /tmp/launch.err; exit 1; fi
     done
-    sleep 60
+    sleep 120
   done
 fi
 IP=$(oci compute instance list-vnics --instance-id "$ID" --query 'data[0]."public-ip"' --raw-output)
