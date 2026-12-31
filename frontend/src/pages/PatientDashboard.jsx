@@ -54,7 +54,7 @@ export default function PatientDashboard() {
     if (!approveCode.trim()) return;
     try {
       const r = await api.post("/consent/approve", { code: approveCode.trim() });
-      toast.success("Access approved for " + (r.data.facility || "the clinic"));
+      toast.success("Access approved for " + (r.data.facility_name || r.data.facility || "the clinic") + " for the next 2 hours");
       setApproveCode("");
     } catch (e) { toast.error("Invalid or expired code"); }
   };

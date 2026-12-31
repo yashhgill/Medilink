@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { allergyConflicts } from "@/lib/allergy";
 import AppShell from "@/components/AppShell";
 import api from "@/lib/api";
 import { useAuth } from "@/contexts/AuthContext";
@@ -119,6 +120,11 @@ export default function PharmacyDashboard() {
                   {a.record?.diagnosis && (
                     <div className="text-[15px] mt-2"><span className="text-[#566663]">Diagnosis:</span> {a.record.diagnosis}</div>
                   )}
+                  {allergyConflicts(a.record?.allergies, a.record?.prescriptions).map((c, i) => (
+                    <div key={i} role="alert" data-testid="pharmacy-conflict" className="mt-2 rounded-lg border border-[#E7B4A8] bg-[#FBEDEA] px-2.5 py-1.5 text-[14px] font-semibold text-[#8E1F17]">
+                      Check before dispensing: {c.reason}, and the patient is allergic to {a.record.allergies}.
+                    </div>
+                  ))}
 
                   {a.record?.prescriptions?.length > 0 ? (
                     <div className="mt-3 grid sm:grid-cols-2 gap-2">
