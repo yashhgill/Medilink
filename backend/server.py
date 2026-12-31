@@ -2433,7 +2433,9 @@ async def approve_consent(body: ConsentApproveIn, u=Depends(current_user)):
                 sync_status="local"))
     await enqueue_sync("record_consents", d["id"], "UPDATE", {})
     await audit_log(u["id"], u["role"], "GRANT_RECORD_CONSENT", "record_consents", d["id"])
-    return {"ok": True, "facility": d["requesting_facility"]}
+    fac = await database.fetch_one(facilities_t.select().where(facilities_t.c.code == d["requesting_facility"]))
+    return {"ok": True, "facility": d["requesting_facility"],
+            "facility_name": (dict(fac).get("name") if fac else None) or d["requesting_facility"]}
 
 class BreakGlassIn(BaseModel):
     patient_id: str

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { allergyConflicts } from "@/lib/allergy";
 import { fmtDateTime, fmtDate } from "@/lib/utils";
 import AppShell from "@/components/AppShell";
 import ICScanner from "@/components/ICScanner";
@@ -183,9 +184,17 @@ export default function DoctorDashboard() {
     setForm({ ...form, prescriptions: copy.length ? copy : [{ medicine: "", dosage: "", frequency: "", duration: "" }] });
   };
 
+  const [allergyAck, setAllergyAck] = useState(false);
+  const conflicts = allergyConflicts(form.allergies, form.prescriptions);
+
   const saveRecord = async () => {
     if (!activePatientId || !form.diagnosis) {
       toast.error("Diagnosis is required");
+      return;
+    }
+    if (conflicts.length && !allergyAck) {
+      setAllergyAck(true);
+      toast.error("Allergy warning: check the prescription before saving");
       return;
     }
     try {
@@ -206,6 +215,7 @@ export default function DoctorDashboard() {
         appointment_id: activeApptId,
       });
       toast.success("Record saved · syncing to cloud");
+      setAllergyAck(false);
       setRecOpen(false);
       setForm({
         diagnosis: "",
@@ -496,7 +506,7 @@ export default function DoctorDashboard() {
               }
             />
             <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-              <div className="space-y-1"><Label className="text-xs">BP</Label><Input data-testid="rec-bp" placeholder="120/80" value={form.bp} onChange={(e) => setForm({ ...form, bp: e.target.value })} className="border-[#DAE2DF] font-mono" /></div>
+              <div className="space-y-1"><Label className="text-xs">BP</Label><Input data-testid="rec-bp" placeholder="e.g. 120/80" value={form.bp} onChange={(e) => setForm({ ...form, bp: e.target.value })} className="border-[#DAE2DF] font-mono" /></div>
               <div className="space-y-1"><Label className="text-xs">HR</Label><Input data-testid="rec-hr" value={form.hr} onChange={(e) => setForm({ ...form, hr: e.target.value })} className="border-[#DAE2DF] font-mono" /></div>
               <div className="space-y-1"><Label className="text-xs">Temp °C</Label><Input data-testid="rec-temp" value={form.temp} onChange={(e) => setForm({ ...form, temp: e.target.value })} className="border-[#DAE2DF] font-mono" /></div>
               <div className="space-y-1"><Label className="text-xs">Weight</Label><Input data-testid="rec-weight" value={form.weight} onChange={(e) => setForm({ ...form, weight: e.target.value })} className="border-[#DAE2DF] font-mono" /></div>
@@ -564,13 +574,20 @@ export default function DoctorDashboard() {
             />
           </div>
 
+          {conflicts.length > 0 && (
+            <div data-testid="allergy-warning" role="alert" className="rounded-xl border border-[#E7B4A8] bg-[#FBEDEA] p-3 text-[14px] text-[#8E1F17]">
+              <div className="font-semibold">Allergy warning</div>
+              {conflicts.map((c, i) => <div key={i}>{c.reason}. The patient is allergic to {form.allergies}.</div>)}
+              {allergyAck && <div className="mt-1">Change the medicine, or press Save anyway if you have checked it.</div>}
+            </div>
+          )}
           <DialogFooter>
             <Button
               data-testid="rec-save-btn"
               onClick={saveRecord}
-              className="bg-[var(--ml-primary)] hover:bg-[var(--ml-primary-soft)] text-[#EEF2F1]"
+              className={conflicts.length && allergyAck ? "bg-[#8E1F17] hover:bg-[#A52A20] text-white" : "bg-[var(--ml-primary)] hover:bg-[var(--ml-primary-soft)] text-[#EEF2F1]"}
             >
-              Save & sync record
+              {conflicts.length && allergyAck ? "Save anyway" : "Save & sync record"}
             </Button>
           </DialogFooter>
         </DialogContent>
