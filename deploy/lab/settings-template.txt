@@ -1,0 +1,35 @@
+# MediLink Lab Settings
+# Every computer in the demonstration uses this same file.
+# Lines starting with # are notes. Change only the values after the = signs.
+
+# ---- shared settings
+# The cloud node (Supabase session pooler, role medilink_app). Leave empty to run
+# each clinic on its own with no cross-clinic sharing.
+# Format: postgresql://medilink_app.PROJECTREF:PASSWORD@aws-1-ap-northeast-2.pooler.supabase.com:5432/postgres
+CLOUD_DATABASE_URL=
+CLOUD_SCHEMA=medilink
+
+# The three clinics. Each computer runs one of them.
+# _ADDRESS is that computer's IP address; only the patient portal needs it.
+CLINIC1_ID=melaka
+CLINIC1_NAME=Klinik Melaka
+CLINIC1_PORT=8001
+CLINIC1_ADDRESS=
+
+CLINIC2_ID=jasin
+CLINIC2_NAME=Klinik Jasin
+CLINIC2_PORT=8002
+CLINIC2_ADDRESS=
+
+CLINIC3_ID=alorgajah
+CLINIC3_NAME=Klinik Alor Gajah
+CLINIC3_PORT=8003
+CLINIC3_ADDRESS=
+
+PORTAL_PORT=8000
+ADMIN_PASSWORD=Admin@123
+OPEN_BROWSER=yes
+
+# Optional: a Groq API key enables the language-model triage; without it the
+# offline rule-based triage engine is used.
+GROQ_API_KEY=
