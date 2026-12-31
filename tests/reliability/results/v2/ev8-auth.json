@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "case": "Authentication: No credentials -> /api/admin/staff",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authentication: Malformed token -> /api/admin/staff",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authentication: Token signed with the wrong key -> /api/admin/staff",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authentication: Expired token -> /api/admin/staff",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authentication: Valid token from another clinic -> /api/admin/staff",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authentication: wrong password",
+      "expected": "401",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Kiosk route without the kiosk device token",
+      "expected": "401 or 403",
+      "got": 401,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: reception -> POST /api/records",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: pharmacy -> POST /api/records",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: reception -> GET /api/admin/staff",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: doctor -> GET /api/admin/staff",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: pharmacy -> GET /api/admin/staff",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: doctor -> POST /api/admin/wipe",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Authorisation: reception -> POST /api/admin/wipe",
+      "expected": "403",
+      "got": 403,
+      "result": "Pass"
+    },
+    {
+      "case": "Control: admin -> GET /api/admin/staff",
+      "expected": "200",
+      "got": 200,
+      "result": "Pass"
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "unauthorised_succeeded": 0
+}

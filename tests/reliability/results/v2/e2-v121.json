@@ -1,0 +1,3166 @@
+{
+  "experiment": "E2",
+  "label": "v121",
+  "runs": [
+    {
+      "label": "v121",
+      "visits_offline": 10,
+      "repeat": 0,
+      "writes_ok": 30,
+      "writes_total": 30,
+      "offline_write_p95_ms": 2314.2,
+      "queue_at_reconnect": 40,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 1.77,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.01,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.26,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.51,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.02,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.27,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.52,
+          "pending": 19,
+          "stranded": 0
+        },
+        {
+          "t": 1.77,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 10,
+      "repeat": 1,
+      "writes_ok": 30,
+      "writes_total": 30,
+      "offline_write_p95_ms": 341.9,
+      "queue_at_reconnect": 40,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 3.79,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.02,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.78,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.03,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.28,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.53,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.78,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 3.03,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 3.29,
+          "pending": 38,
+          "stranded": 0
+        },
+        {
+          "t": 3.54,
+          "pending": 15,
+          "stranded": 0
+        },
+        {
+          "t": 3.79,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 10,
+      "repeat": 2,
+      "writes_ok": 30,
+      "writes_total": 30,
+      "offline_write_p95_ms": 325.2,
+      "queue_at_reconnect": 40,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 3.78,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 10,
+          "in_cloud": 10,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.01,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.26,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.02,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.27,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.52,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 1.77,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.02,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.28,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.53,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 2.78,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 3.03,
+          "pending": 40,
+          "stranded": 0
+        },
+        {
+          "t": 3.28,
+          "pending": 33,
+          "stranded": 0
+        },
+        {
+          "t": 3.53,
+          "pending": 9,
+          "stranded": 0
+        },
+        {
+          "t": 3.78,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 50,
+      "repeat": 0,
+      "writes_ok": 150,
+      "writes_total": 150,
+      "offline_write_p95_ms": 1661.9,
+      "queue_at_reconnect": 200,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 7.06,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 1.02,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 1.27,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 1.78,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 2.03,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 2.28,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 2.53,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 2.78,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 3.04,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 3.29,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 3.54,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 3.79,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 4.04,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 4.29,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 4.54,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 4.8,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 5.05,
+          "pending": 180,
+          "stranded": 0
+        },
+        {
+          "t": 5.3,
+          "pending": 155,
+          "stranded": 0
+        },
+        {
+          "t": 5.55,
+          "pending": 132,
+          "stranded": 0
+        },
+        {
+          "t": 5.8,
+          "pending": 105,
+          "stranded": 0
+        },
+        {
+          "t": 6.05,
+          "pending": 81,
+          "stranded": 0
+        },
+        {
+          "t": 6.3,
+          "pending": 55,
+          "stranded": 0
+        },
+        {
+          "t": 6.55,
+          "pending": 33,
+          "stranded": 0
+        },
+        {
+          "t": 6.81,
+          "pending": 10,
+          "stranded": 0
+        },
+        {
+          "t": 7.06,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 50,
+      "repeat": 1,
+      "writes_ok": 150,
+      "writes_total": 150,
+      "offline_write_p95_ms": 401.8,
+      "queue_at_reconnect": 200,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 2.79,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 185,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 161,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 138,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 114,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 92,
+          "stranded": 0
+        },
+        {
+          "t": 1.78,
+          "pending": 69,
+          "stranded": 0
+        },
+        {
+          "t": 2.03,
+          "pending": 47,
+          "stranded": 0
+        },
+        {
+          "t": 2.28,
+          "pending": 27,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 10,
+          "stranded": 0
+        },
+        {
+          "t": 2.79,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 50,
+      "repeat": 2,
+      "writes_ok": 150,
+      "writes_total": 150,
+      "offline_write_p95_ms": 367.5,
+      "queue_at_reconnect": 200,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 2.54,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 50,
+          "in_cloud": 50,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 200,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 188,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 164,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 142,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 121,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 97,
+          "stranded": 0
+        },
+        {
+          "t": 1.78,
+          "pending": 72,
+          "stranded": 0
+        },
+        {
+          "t": 2.03,
+          "pending": 46,
+          "stranded": 0
+        },
+        {
+          "t": 2.28,
+          "pending": 19,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 100,
+      "repeat": 0,
+      "writes_ok": 300,
+      "writes_total": 300,
+      "offline_write_p95_ms": 1694.3,
+      "queue_at_reconnect": 400,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 7.33,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.53,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.79,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.04,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.29,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.8,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 3.05,
+          "pending": 383,
+          "stranded": 0
+        },
+        {
+          "t": 3.3,
+          "pending": 359,
+          "stranded": 0
+        },
+        {
+          "t": 3.55,
+          "pending": 335,
+          "stranded": 0
+        },
+        {
+          "t": 3.8,
+          "pending": 311,
+          "stranded": 0
+        },
+        {
+          "t": 4.06,
+          "pending": 289,
+          "stranded": 0
+        },
+        {
+          "t": 4.31,
+          "pending": 266,
+          "stranded": 0
+        },
+        {
+          "t": 4.56,
+          "pending": 242,
+          "stranded": 0
+        },
+        {
+          "t": 4.81,
+          "pending": 215,
+          "stranded": 0
+        },
+        {
+          "t": 5.06,
+          "pending": 193,
+          "stranded": 0
+        },
+        {
+          "t": 5.32,
+          "pending": 170,
+          "stranded": 0
+        },
+        {
+          "t": 5.57,
+          "pending": 147,
+          "stranded": 0
+        },
+        {
+          "t": 5.82,
+          "pending": 122,
+          "stranded": 0
+        },
+        {
+          "t": 6.07,
+          "pending": 99,
+          "stranded": 0
+        },
+        {
+          "t": 6.32,
+          "pending": 76,
+          "stranded": 0
+        },
+        {
+          "t": 6.58,
+          "pending": 54,
+          "stranded": 0
+        },
+        {
+          "t": 6.83,
+          "pending": 31,
+          "stranded": 0
+        },
+        {
+          "t": 7.08,
+          "pending": 9,
+          "stranded": 0
+        },
+        {
+          "t": 7.33,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 100,
+      "repeat": 1,
+      "writes_ok": 300,
+      "writes_total": 300,
+      "offline_write_p95_ms": 383.2,
+      "queue_at_reconnect": 400,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 6.33,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.79,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.04,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.29,
+          "pending": 383,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 360,
+          "stranded": 0
+        },
+        {
+          "t": 2.8,
+          "pending": 336,
+          "stranded": 0
+        },
+        {
+          "t": 3.05,
+          "pending": 312,
+          "stranded": 0
+        },
+        {
+          "t": 3.3,
+          "pending": 288,
+          "stranded": 0
+        },
+        {
+          "t": 3.55,
+          "pending": 262,
+          "stranded": 0
+        },
+        {
+          "t": 3.8,
+          "pending": 235,
+          "stranded": 0
+        },
+        {
+          "t": 4.06,
+          "pending": 208,
+          "stranded": 0
+        },
+        {
+          "t": 4.31,
+          "pending": 185,
+          "stranded": 0
+        },
+        {
+          "t": 4.56,
+          "pending": 161,
+          "stranded": 0
+        },
+        {
+          "t": 4.81,
+          "pending": 134,
+          "stranded": 0
+        },
+        {
+          "t": 5.07,
+          "pending": 113,
+          "stranded": 0
+        },
+        {
+          "t": 5.32,
+          "pending": 90,
+          "stranded": 0
+        },
+        {
+          "t": 5.57,
+          "pending": 63,
+          "stranded": 0
+        },
+        {
+          "t": 5.82,
+          "pending": 35,
+          "stranded": 0
+        },
+        {
+          "t": 6.08,
+          "pending": 8,
+          "stranded": 0
+        },
+        {
+          "t": 6.33,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 100,
+      "repeat": 2,
+      "writes_ok": 300,
+      "writes_total": 300,
+      "offline_write_p95_ms": 400.3,
+      "queue_at_reconnect": 400,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 6.08,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 100,
+          "in_cloud": 100,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 1.78,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.04,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 2.29,
+          "pending": 390,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 366,
+          "stranded": 0
+        },
+        {
+          "t": 2.8,
+          "pending": 340,
+          "stranded": 0
+        },
+        {
+          "t": 3.05,
+          "pending": 313,
+          "stranded": 0
+        },
+        {
+          "t": 3.3,
+          "pending": 287,
+          "stranded": 0
+        },
+        {
+          "t": 3.55,
+          "pending": 262,
+          "stranded": 0
+        },
+        {
+          "t": 3.81,
+          "pending": 236,
+          "stranded": 0
+        },
+        {
+          "t": 4.06,
+          "pending": 207,
+          "stranded": 0
+        },
+        {
+          "t": 4.31,
+          "pending": 179,
+          "stranded": 0
+        },
+        {
+          "t": 4.56,
+          "pending": 152,
+          "stranded": 0
+        },
+        {
+          "t": 4.82,
+          "pending": 124,
+          "stranded": 0
+        },
+        {
+          "t": 5.07,
+          "pending": 96,
+          "stranded": 0
+        },
+        {
+          "t": 5.32,
+          "pending": 70,
+          "stranded": 0
+        },
+        {
+          "t": 5.57,
+          "pending": 43,
+          "stranded": 0
+        },
+        {
+          "t": 5.83,
+          "pending": 16,
+          "stranded": 0
+        },
+        {
+          "t": 6.08,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 250,
+      "repeat": 0,
+      "writes_ok": 750,
+      "writes_total": 750,
+      "offline_write_p95_ms": 1796.8,
+      "queue_at_reconnect": 1000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 9.38,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.01,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.77,
+          "pending": 976,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 946,
+          "stranded": 0
+        },
+        {
+          "t": 1.28,
+          "pending": 917,
+          "stranded": 0
+        },
+        {
+          "t": 1.53,
+          "pending": 888,
+          "stranded": 0
+        },
+        {
+          "t": 1.79,
+          "pending": 859,
+          "stranded": 0
+        },
+        {
+          "t": 2.04,
+          "pending": 831,
+          "stranded": 0
+        },
+        {
+          "t": 2.29,
+          "pending": 803,
+          "stranded": 0
+        },
+        {
+          "t": 2.54,
+          "pending": 773,
+          "stranded": 0
+        },
+        {
+          "t": 2.8,
+          "pending": 742,
+          "stranded": 0
+        },
+        {
+          "t": 3.05,
+          "pending": 711,
+          "stranded": 0
+        },
+        {
+          "t": 3.3,
+          "pending": 679,
+          "stranded": 0
+        },
+        {
+          "t": 3.56,
+          "pending": 645,
+          "stranded": 0
+        },
+        {
+          "t": 3.81,
+          "pending": 616,
+          "stranded": 0
+        },
+        {
+          "t": 4.06,
+          "pending": 588,
+          "stranded": 0
+        },
+        {
+          "t": 4.32,
+          "pending": 560,
+          "stranded": 0
+        },
+        {
+          "t": 4.57,
+          "pending": 531,
+          "stranded": 0
+        },
+        {
+          "t": 4.83,
+          "pending": 504,
+          "stranded": 0
+        },
+        {
+          "t": 5.08,
+          "pending": 475,
+          "stranded": 0
+        },
+        {
+          "t": 5.33,
+          "pending": 448,
+          "stranded": 0
+        },
+        {
+          "t": 5.59,
+          "pending": 422,
+          "stranded": 0
+        },
+        {
+          "t": 5.84,
+          "pending": 391,
+          "stranded": 0
+        },
+        {
+          "t": 6.09,
+          "pending": 360,
+          "stranded": 0
+        },
+        {
+          "t": 6.34,
+          "pending": 331,
+          "stranded": 0
+        },
+        {
+          "t": 6.6,
+          "pending": 304,
+          "stranded": 0
+        },
+        {
+          "t": 6.85,
+          "pending": 275,
+          "stranded": 0
+        },
+        {
+          "t": 7.1,
+          "pending": 244,
+          "stranded": 0
+        },
+        {
+          "t": 7.36,
+          "pending": 214,
+          "stranded": 0
+        },
+        {
+          "t": 7.61,
+          "pending": 188,
+          "stranded": 0
+        },
+        {
+          "t": 7.86,
+          "pending": 158,
+          "stranded": 0
+        },
+        {
+          "t": 8.11,
+          "pending": 127,
+          "stranded": 0
+        },
+        {
+          "t": 8.37,
+          "pending": 98,
+          "stranded": 0
+        },
+        {
+          "t": 8.62,
+          "pending": 72,
+          "stranded": 0
+        },
+        {
+          "t": 8.87,
+          "pending": 45,
+          "stranded": 0
+        },
+        {
+          "t": 9.13,
+          "pending": 18,
+          "stranded": 0
+        },
+        {
+          "t": 9.38,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 250,
+      "repeat": 1,
+      "writes_ok": 750,
+      "writes_total": 750,
+      "offline_write_p95_ms": 329.6,
+      "queue_at_reconnect": 1000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 12.96,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.29,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.54,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.79,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.05,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.3,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.55,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.81,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.06,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.32,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.57,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.82,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 4.08,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 4.33,
+          "pending": 989,
+          "stranded": 0
+        },
+        {
+          "t": 4.59,
+          "pending": 961,
+          "stranded": 0
+        },
+        {
+          "t": 4.84,
+          "pending": 930,
+          "stranded": 0
+        },
+        {
+          "t": 5.09,
+          "pending": 900,
+          "stranded": 0
+        },
+        {
+          "t": 5.35,
+          "pending": 870,
+          "stranded": 0
+        },
+        {
+          "t": 5.6,
+          "pending": 841,
+          "stranded": 0
+        },
+        {
+          "t": 5.85,
+          "pending": 809,
+          "stranded": 0
+        },
+        {
+          "t": 6.11,
+          "pending": 780,
+          "stranded": 0
+        },
+        {
+          "t": 6.36,
+          "pending": 748,
+          "stranded": 0
+        },
+        {
+          "t": 6.61,
+          "pending": 720,
+          "stranded": 0
+        },
+        {
+          "t": 6.87,
+          "pending": 692,
+          "stranded": 0
+        },
+        {
+          "t": 7.13,
+          "pending": 663,
+          "stranded": 0
+        },
+        {
+          "t": 7.38,
+          "pending": 637,
+          "stranded": 0
+        },
+        {
+          "t": 7.63,
+          "pending": 613,
+          "stranded": 0
+        },
+        {
+          "t": 7.89,
+          "pending": 587,
+          "stranded": 0
+        },
+        {
+          "t": 8.14,
+          "pending": 561,
+          "stranded": 0
+        },
+        {
+          "t": 8.4,
+          "pending": 534,
+          "stranded": 0
+        },
+        {
+          "t": 8.65,
+          "pending": 506,
+          "stranded": 0
+        },
+        {
+          "t": 8.91,
+          "pending": 476,
+          "stranded": 0
+        },
+        {
+          "t": 9.16,
+          "pending": 447,
+          "stranded": 0
+        },
+        {
+          "t": 9.41,
+          "pending": 417,
+          "stranded": 0
+        },
+        {
+          "t": 9.67,
+          "pending": 389,
+          "stranded": 0
+        },
+        {
+          "t": 9.92,
+          "pending": 360,
+          "stranded": 0
+        },
+        {
+          "t": 10.17,
+          "pending": 330,
+          "stranded": 0
+        },
+        {
+          "t": 10.43,
+          "pending": 300,
+          "stranded": 0
+        },
+        {
+          "t": 10.68,
+          "pending": 267,
+          "stranded": 0
+        },
+        {
+          "t": 10.93,
+          "pending": 236,
+          "stranded": 0
+        },
+        {
+          "t": 11.19,
+          "pending": 204,
+          "stranded": 0
+        },
+        {
+          "t": 11.44,
+          "pending": 171,
+          "stranded": 0
+        },
+        {
+          "t": 11.7,
+          "pending": 143,
+          "stranded": 0
+        },
+        {
+          "t": 11.95,
+          "pending": 111,
+          "stranded": 0
+        },
+        {
+          "t": 12.2,
+          "pending": 81,
+          "stranded": 0
+        },
+        {
+          "t": 12.46,
+          "pending": 49,
+          "stranded": 0
+        },
+        {
+          "t": 12.71,
+          "pending": 20,
+          "stranded": 0
+        },
+        {
+          "t": 12.96,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 250,
+      "repeat": 2,
+      "writes_ok": 750,
+      "writes_total": 750,
+      "offline_write_p95_ms": 334.6,
+      "queue_at_reconnect": 1000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 12.47,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 250,
+          "in_cloud": 250,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.01,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.52,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.03,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.29,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.54,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 1.8,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.05,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.3,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.56,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 2.81,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.07,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.32,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.58,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 3.83,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 4.08,
+          "pending": 1000,
+          "stranded": 0
+        },
+        {
+          "t": 4.34,
+          "pending": 981,
+          "stranded": 0
+        },
+        {
+          "t": 4.59,
+          "pending": 950,
+          "stranded": 0
+        },
+        {
+          "t": 4.85,
+          "pending": 918,
+          "stranded": 0
+        },
+        {
+          "t": 5.1,
+          "pending": 881,
+          "stranded": 0
+        },
+        {
+          "t": 5.35,
+          "pending": 848,
+          "stranded": 0
+        },
+        {
+          "t": 5.61,
+          "pending": 818,
+          "stranded": 0
+        },
+        {
+          "t": 5.86,
+          "pending": 788,
+          "stranded": 0
+        },
+        {
+          "t": 6.12,
+          "pending": 757,
+          "stranded": 0
+        },
+        {
+          "t": 6.37,
+          "pending": 728,
+          "stranded": 0
+        },
+        {
+          "t": 6.63,
+          "pending": 702,
+          "stranded": 0
+        },
+        {
+          "t": 6.88,
+          "pending": 676,
+          "stranded": 0
+        },
+        {
+          "t": 7.13,
+          "pending": 645,
+          "stranded": 0
+        },
+        {
+          "t": 7.39,
+          "pending": 619,
+          "stranded": 0
+        },
+        {
+          "t": 7.64,
+          "pending": 592,
+          "stranded": 0
+        },
+        {
+          "t": 7.9,
+          "pending": 563,
+          "stranded": 0
+        },
+        {
+          "t": 8.15,
+          "pending": 531,
+          "stranded": 0
+        },
+        {
+          "t": 8.4,
+          "pending": 499,
+          "stranded": 0
+        },
+        {
+          "t": 8.66,
+          "pending": 466,
+          "stranded": 0
+        },
+        {
+          "t": 8.91,
+          "pending": 436,
+          "stranded": 0
+        },
+        {
+          "t": 9.17,
+          "pending": 408,
+          "stranded": 0
+        },
+        {
+          "t": 9.42,
+          "pending": 375,
+          "stranded": 0
+        },
+        {
+          "t": 9.68,
+          "pending": 342,
+          "stranded": 0
+        },
+        {
+          "t": 9.93,
+          "pending": 311,
+          "stranded": 0
+        },
+        {
+          "t": 10.18,
+          "pending": 279,
+          "stranded": 0
+        },
+        {
+          "t": 10.44,
+          "pending": 245,
+          "stranded": 0
+        },
+        {
+          "t": 10.69,
+          "pending": 213,
+          "stranded": 0
+        },
+        {
+          "t": 10.95,
+          "pending": 182,
+          "stranded": 0
+        },
+        {
+          "t": 11.2,
+          "pending": 150,
+          "stranded": 0
+        },
+        {
+          "t": 11.45,
+          "pending": 118,
+          "stranded": 0
+        },
+        {
+          "t": 11.71,
+          "pending": 83,
+          "stranded": 0
+        },
+        {
+          "t": 11.96,
+          "pending": 49,
+          "stranded": 0
+        },
+        {
+          "t": 12.22,
+          "pending": 16,
+          "stranded": 0
+        },
+        {
+          "t": 12.47,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 500,
+      "repeat": 0,
+      "writes_ok": 1500,
+      "writes_total": 1500,
+      "offline_write_p95_ms": 1682.5,
+      "queue_at_reconnect": 2000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 21.46,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.53,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.78,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 1.04,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 1.29,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 1.55,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 1.8,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 2.06,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 2.31,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 2.57,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 2.82,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 3.08,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 3.33,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 3.59,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 3.84,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 4.1,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 4.35,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 4.61,
+          "pending": 1994,
+          "stranded": 0
+        },
+        {
+          "t": 4.86,
+          "pending": 1961,
+          "stranded": 0
+        },
+        {
+          "t": 5.12,
+          "pending": 1928,
+          "stranded": 0
+        },
+        {
+          "t": 5.37,
+          "pending": 1894,
+          "stranded": 0
+        },
+        {
+          "t": 5.62,
+          "pending": 1861,
+          "stranded": 0
+        },
+        {
+          "t": 5.88,
+          "pending": 1828,
+          "stranded": 0
+        },
+        {
+          "t": 6.13,
+          "pending": 1795,
+          "stranded": 0
+        },
+        {
+          "t": 6.39,
+          "pending": 1761,
+          "stranded": 0
+        },
+        {
+          "t": 6.64,
+          "pending": 1728,
+          "stranded": 0
+        },
+        {
+          "t": 6.9,
+          "pending": 1695,
+          "stranded": 0
+        },
+        {
+          "t": 7.15,
+          "pending": 1660,
+          "stranded": 0
+        },
+        {
+          "t": 7.41,
+          "pending": 1627,
+          "stranded": 0
+        },
+        {
+          "t": 7.66,
+          "pending": 1595,
+          "stranded": 0
+        },
+        {
+          "t": 7.92,
+          "pending": 1568,
+          "stranded": 0
+        },
+        {
+          "t": 8.17,
+          "pending": 1533,
+          "stranded": 0
+        },
+        {
+          "t": 8.43,
+          "pending": 1498,
+          "stranded": 0
+        },
+        {
+          "t": 8.68,
+          "pending": 1464,
+          "stranded": 0
+        },
+        {
+          "t": 8.94,
+          "pending": 1429,
+          "stranded": 0
+        },
+        {
+          "t": 9.19,
+          "pending": 1398,
+          "stranded": 0
+        },
+        {
+          "t": 9.45,
+          "pending": 1367,
+          "stranded": 0
+        },
+        {
+          "t": 9.7,
+          "pending": 1336,
+          "stranded": 0
+        },
+        {
+          "t": 9.96,
+          "pending": 1300,
+          "stranded": 0
+        },
+        {
+          "t": 10.22,
+          "pending": 1267,
+          "stranded": 0
+        },
+        {
+          "t": 10.47,
+          "pending": 1235,
+          "stranded": 0
+        },
+        {
+          "t": 10.73,
+          "pending": 1201,
+          "stranded": 0
+        },
+        {
+          "t": 10.98,
+          "pending": 1169,
+          "stranded": 0
+        },
+        {
+          "t": 11.24,
+          "pending": 1138,
+          "stranded": 0
+        },
+        {
+          "t": 11.49,
+          "pending": 1104,
+          "stranded": 0
+        },
+        {
+          "t": 11.75,
+          "pending": 1070,
+          "stranded": 0
+        },
+        {
+          "t": 12.0,
+          "pending": 1040,
+          "stranded": 0
+        },
+        {
+          "t": 12.26,
+          "pending": 1011,
+          "stranded": 0
+        },
+        {
+          "t": 12.51,
+          "pending": 980,
+          "stranded": 0
+        },
+        {
+          "t": 12.77,
+          "pending": 949,
+          "stranded": 0
+        },
+        {
+          "t": 13.02,
+          "pending": 922,
+          "stranded": 0
+        },
+        {
+          "t": 13.28,
+          "pending": 894,
+          "stranded": 0
+        },
+        {
+          "t": 13.54,
+          "pending": 867,
+          "stranded": 0
+        },
+        {
+          "t": 13.79,
+          "pending": 840,
+          "stranded": 0
+        },
+        {
+          "t": 14.05,
+          "pending": 815,
+          "stranded": 0
+        },
+        {
+          "t": 14.31,
+          "pending": 789,
+          "stranded": 0
+        },
+        {
+          "t": 14.56,
+          "pending": 762,
+          "stranded": 0
+        },
+        {
+          "t": 14.82,
+          "pending": 735,
+          "stranded": 0
+        },
+        {
+          "t": 15.07,
+          "pending": 709,
+          "stranded": 0
+        },
+        {
+          "t": 15.33,
+          "pending": 682,
+          "stranded": 0
+        },
+        {
+          "t": 15.58,
+          "pending": 653,
+          "stranded": 0
+        },
+        {
+          "t": 15.84,
+          "pending": 624,
+          "stranded": 0
+        },
+        {
+          "t": 16.1,
+          "pending": 597,
+          "stranded": 0
+        },
+        {
+          "t": 16.35,
+          "pending": 566,
+          "stranded": 0
+        },
+        {
+          "t": 16.61,
+          "pending": 537,
+          "stranded": 0
+        },
+        {
+          "t": 16.86,
+          "pending": 510,
+          "stranded": 0
+        },
+        {
+          "t": 17.12,
+          "pending": 483,
+          "stranded": 0
+        },
+        {
+          "t": 17.37,
+          "pending": 454,
+          "stranded": 0
+        },
+        {
+          "t": 17.63,
+          "pending": 422,
+          "stranded": 0
+        },
+        {
+          "t": 17.88,
+          "pending": 400,
+          "stranded": 0
+        },
+        {
+          "t": 18.14,
+          "pending": 369,
+          "stranded": 0
+        },
+        {
+          "t": 18.4,
+          "pending": 338,
+          "stranded": 0
+        },
+        {
+          "t": 18.65,
+          "pending": 309,
+          "stranded": 0
+        },
+        {
+          "t": 18.91,
+          "pending": 282,
+          "stranded": 0
+        },
+        {
+          "t": 19.16,
+          "pending": 252,
+          "stranded": 0
+        },
+        {
+          "t": 19.42,
+          "pending": 222,
+          "stranded": 0
+        },
+        {
+          "t": 19.68,
+          "pending": 195,
+          "stranded": 0
+        },
+        {
+          "t": 19.93,
+          "pending": 166,
+          "stranded": 0
+        },
+        {
+          "t": 20.19,
+          "pending": 135,
+          "stranded": 0
+        },
+        {
+          "t": 20.44,
+          "pending": 105,
+          "stranded": 0
+        },
+        {
+          "t": 20.7,
+          "pending": 76,
+          "stranded": 0
+        },
+        {
+          "t": 20.95,
+          "pending": 47,
+          "stranded": 0
+        },
+        {
+          "t": 21.21,
+          "pending": 15,
+          "stranded": 0
+        },
+        {
+          "t": 21.46,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 500,
+      "repeat": 1,
+      "writes_ok": 1500,
+      "writes_total": 1500,
+      "offline_write_p95_ms": 328.5,
+      "queue_at_reconnect": 2000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 16.94,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.02,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.27,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.53,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.79,
+          "pending": 1974,
+          "stranded": 0
+        },
+        {
+          "t": 1.04,
+          "pending": 1941,
+          "stranded": 0
+        },
+        {
+          "t": 1.3,
+          "pending": 1907,
+          "stranded": 0
+        },
+        {
+          "t": 1.55,
+          "pending": 1875,
+          "stranded": 0
+        },
+        {
+          "t": 1.81,
+          "pending": 1840,
+          "stranded": 0
+        },
+        {
+          "t": 2.07,
+          "pending": 1807,
+          "stranded": 0
+        },
+        {
+          "t": 2.32,
+          "pending": 1775,
+          "stranded": 0
+        },
+        {
+          "t": 2.58,
+          "pending": 1745,
+          "stranded": 0
+        },
+        {
+          "t": 2.84,
+          "pending": 1712,
+          "stranded": 0
+        },
+        {
+          "t": 3.09,
+          "pending": 1679,
+          "stranded": 0
+        },
+        {
+          "t": 3.35,
+          "pending": 1646,
+          "stranded": 0
+        },
+        {
+          "t": 3.6,
+          "pending": 1613,
+          "stranded": 0
+        },
+        {
+          "t": 3.86,
+          "pending": 1589,
+          "stranded": 0
+        },
+        {
+          "t": 4.12,
+          "pending": 1556,
+          "stranded": 0
+        },
+        {
+          "t": 4.37,
+          "pending": 1524,
+          "stranded": 0
+        },
+        {
+          "t": 4.63,
+          "pending": 1489,
+          "stranded": 0
+        },
+        {
+          "t": 4.89,
+          "pending": 1456,
+          "stranded": 0
+        },
+        {
+          "t": 5.14,
+          "pending": 1423,
+          "stranded": 0
+        },
+        {
+          "t": 5.4,
+          "pending": 1391,
+          "stranded": 0
+        },
+        {
+          "t": 5.66,
+          "pending": 1357,
+          "stranded": 0
+        },
+        {
+          "t": 5.91,
+          "pending": 1325,
+          "stranded": 0
+        },
+        {
+          "t": 6.17,
+          "pending": 1293,
+          "stranded": 0
+        },
+        {
+          "t": 6.43,
+          "pending": 1260,
+          "stranded": 0
+        },
+        {
+          "t": 6.69,
+          "pending": 1227,
+          "stranded": 0
+        },
+        {
+          "t": 6.94,
+          "pending": 1197,
+          "stranded": 0
+        },
+        {
+          "t": 7.2,
+          "pending": 1165,
+          "stranded": 0
+        },
+        {
+          "t": 7.45,
+          "pending": 1133,
+          "stranded": 0
+        },
+        {
+          "t": 7.71,
+          "pending": 1101,
+          "stranded": 0
+        },
+        {
+          "t": 7.97,
+          "pending": 1069,
+          "stranded": 0
+        },
+        {
+          "t": 8.22,
+          "pending": 1040,
+          "stranded": 0
+        },
+        {
+          "t": 8.48,
+          "pending": 1011,
+          "stranded": 0
+        },
+        {
+          "t": 8.73,
+          "pending": 982,
+          "stranded": 0
+        },
+        {
+          "t": 8.99,
+          "pending": 951,
+          "stranded": 0
+        },
+        {
+          "t": 9.25,
+          "pending": 921,
+          "stranded": 0
+        },
+        {
+          "t": 9.5,
+          "pending": 893,
+          "stranded": 0
+        },
+        {
+          "t": 9.76,
+          "pending": 860,
+          "stranded": 0
+        },
+        {
+          "t": 10.01,
+          "pending": 827,
+          "stranded": 0
+        },
+        {
+          "t": 10.27,
+          "pending": 796,
+          "stranded": 0
+        },
+        {
+          "t": 10.53,
+          "pending": 763,
+          "stranded": 0
+        },
+        {
+          "t": 10.78,
+          "pending": 733,
+          "stranded": 0
+        },
+        {
+          "t": 11.04,
+          "pending": 701,
+          "stranded": 0
+        },
+        {
+          "t": 11.3,
+          "pending": 673,
+          "stranded": 0
+        },
+        {
+          "t": 11.56,
+          "pending": 643,
+          "stranded": 0
+        },
+        {
+          "t": 11.81,
+          "pending": 613,
+          "stranded": 0
+        },
+        {
+          "t": 12.07,
+          "pending": 585,
+          "stranded": 0
+        },
+        {
+          "t": 12.32,
+          "pending": 556,
+          "stranded": 0
+        },
+        {
+          "t": 12.58,
+          "pending": 527,
+          "stranded": 0
+        },
+        {
+          "t": 12.84,
+          "pending": 496,
+          "stranded": 0
+        },
+        {
+          "t": 13.09,
+          "pending": 465,
+          "stranded": 0
+        },
+        {
+          "t": 13.35,
+          "pending": 437,
+          "stranded": 0
+        },
+        {
+          "t": 13.61,
+          "pending": 406,
+          "stranded": 0
+        },
+        {
+          "t": 13.86,
+          "pending": 374,
+          "stranded": 0
+        },
+        {
+          "t": 14.12,
+          "pending": 343,
+          "stranded": 0
+        },
+        {
+          "t": 14.38,
+          "pending": 311,
+          "stranded": 0
+        },
+        {
+          "t": 14.63,
+          "pending": 279,
+          "stranded": 0
+        },
+        {
+          "t": 14.89,
+          "pending": 245,
+          "stranded": 0
+        },
+        {
+          "t": 15.15,
+          "pending": 214,
+          "stranded": 0
+        },
+        {
+          "t": 15.41,
+          "pending": 183,
+          "stranded": 0
+        },
+        {
+          "t": 15.66,
+          "pending": 150,
+          "stranded": 0
+        },
+        {
+          "t": 15.92,
+          "pending": 119,
+          "stranded": 0
+        },
+        {
+          "t": 16.18,
+          "pending": 88,
+          "stranded": 0
+        },
+        {
+          "t": 16.43,
+          "pending": 53,
+          "stranded": 0
+        },
+        {
+          "t": 16.69,
+          "pending": 18,
+          "stranded": 0
+        },
+        {
+          "t": 16.94,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    },
+    {
+      "label": "v121",
+      "visits_offline": 500,
+      "repeat": 2,
+      "writes_ok": 1500,
+      "writes_total": 1500,
+      "offline_write_p95_ms": 342.5,
+      "queue_at_reconnect": 2000,
+      "stranded_at_reconnect": 0,
+      "recovery_s": 17.27,
+      "stranded_after": 0,
+      "integrity": {
+        "users": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "appointments": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        },
+        "medical_records": {
+          "created": 500,
+          "in_cloud": 500,
+          "missing": 0
+        }
+      },
+      "write_failures": [],
+      "missing_total": 0,
+      "curve": [
+        {
+          "t": 0.03,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.29,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.54,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 0.8,
+          "pending": 2000,
+          "stranded": 0
+        },
+        {
+          "t": 1.06,
+          "pending": 1998,
+          "stranded": 0
+        },
+        {
+          "t": 1.31,
+          "pending": 1967,
+          "stranded": 0
+        },
+        {
+          "t": 1.57,
+          "pending": 1935,
+          "stranded": 0
+        },
+        {
+          "t": 1.83,
+          "pending": 1902,
+          "stranded": 0
+        },
+        {
+          "t": 2.08,
+          "pending": 1871,
+          "stranded": 0
+        },
+        {
+          "t": 2.34,
+          "pending": 1839,
+          "stranded": 0
+        },
+        {
+          "t": 2.6,
+          "pending": 1807,
+          "stranded": 0
+        },
+        {
+          "t": 2.85,
+          "pending": 1774,
+          "stranded": 0
+        },
+        {
+          "t": 3.11,
+          "pending": 1742,
+          "stranded": 0
+        },
+        {
+          "t": 3.37,
+          "pending": 1708,
+          "stranded": 0
+        },
+        {
+          "t": 3.62,
+          "pending": 1676,
+          "stranded": 0
+        },
+        {
+          "t": 3.88,
+          "pending": 1646,
+          "stranded": 0
+        },
+        {
+          "t": 4.14,
+          "pending": 1615,
+          "stranded": 0
+        },
+        {
+          "t": 4.4,
+          "pending": 1584,
+          "stranded": 0
+        },
+        {
+          "t": 4.66,
+          "pending": 1553,
+          "stranded": 0
+        },
+        {
+          "t": 4.91,
+          "pending": 1522,
+          "stranded": 0
+        },
+        {
+          "t": 5.17,
+          "pending": 1492,
+          "stranded": 0
+        },
+        {
+          "t": 5.43,
+          "pending": 1461,
+          "stranded": 0
+        },
+        {
+          "t": 5.68,
+          "pending": 1430,
+          "stranded": 0
+        },
+        {
+          "t": 5.94,
+          "pending": 1401,
+          "stranded": 0
+        },
+        {
+          "t": 6.2,
+          "pending": 1371,
+          "stranded": 0
+        },
+        {
+          "t": 6.46,
+          "pending": 1340,
+          "stranded": 0
+        },
+        {
+          "t": 6.71,
+          "pending": 1312,
+          "stranded": 0
+        },
+        {
+          "t": 6.97,
+          "pending": 1282,
+          "stranded": 0
+        },
+        {
+          "t": 7.23,
+          "pending": 1249,
+          "stranded": 0
+        },
+        {
+          "t": 7.49,
+          "pending": 1217,
+          "stranded": 0
+        },
+        {
+          "t": 7.74,
+          "pending": 1183,
+          "stranded": 0
+        },
+        {
+          "t": 8.0,
+          "pending": 1152,
+          "stranded": 0
+        },
+        {
+          "t": 8.26,
+          "pending": 1120,
+          "stranded": 0
+        },
+        {
+          "t": 8.52,
+          "pending": 1089,
+          "stranded": 0
+        },
+        {
+          "t": 8.77,
+          "pending": 1055,
+          "stranded": 0
+        },
+        {
+          "t": 9.03,
+          "pending": 1023,
+          "stranded": 0
+        },
+        {
+          "t": 9.29,
+          "pending": 994,
+          "stranded": 0
+        },
+        {
+          "t": 9.54,
+          "pending": 962,
+          "stranded": 0
+        },
+        {
+          "t": 9.8,
+          "pending": 929,
+          "stranded": 0
+        },
+        {
+          "t": 10.06,
+          "pending": 898,
+          "stranded": 0
+        },
+        {
+          "t": 10.31,
+          "pending": 864,
+          "stranded": 0
+        },
+        {
+          "t": 10.57,
+          "pending": 829,
+          "stranded": 0
+        },
+        {
+          "t": 10.83,
+          "pending": 797,
+          "stranded": 0
+        },
+        {
+          "t": 11.09,
+          "pending": 763,
+          "stranded": 0
+        },
+        {
+          "t": 11.34,
+          "pending": 732,
+          "stranded": 0
+        },
+        {
+          "t": 11.6,
+          "pending": 697,
+          "stranded": 0
+        },
+        {
+          "t": 11.86,
+          "pending": 664,
+          "stranded": 0
+        },
+        {
+          "t": 12.12,
+          "pending": 629,
+          "stranded": 0
+        },
+        {
+          "t": 12.37,
+          "pending": 597,
+          "stranded": 0
+        },
+        {
+          "t": 12.63,
+          "pending": 562,
+          "stranded": 0
+        },
+        {
+          "t": 12.89,
+          "pending": 529,
+          "stranded": 0
+        },
+        {
+          "t": 13.15,
+          "pending": 494,
+          "stranded": 0
+        },
+        {
+          "t": 13.41,
+          "pending": 461,
+          "stranded": 0
+        },
+        {
+          "t": 13.67,
+          "pending": 426,
+          "stranded": 0
+        },
+        {
+          "t": 13.93,
+          "pending": 393,
+          "stranded": 0
+        },
+        {
+          "t": 14.18,
+          "pending": 360,
+          "stranded": 0
+        },
+        {
+          "t": 14.44,
+          "pending": 327,
+          "stranded": 0
+        },
+        {
+          "t": 14.7,
+          "pending": 296,
+          "stranded": 0
+        },
+        {
+          "t": 14.95,
+          "pending": 265,
+          "stranded": 0
+        },
+        {
+          "t": 15.21,
+          "pending": 236,
+          "stranded": 0
+        },
+        {
+          "t": 15.47,
+          "pending": 209,
+          "stranded": 0
+        },
+        {
+          "t": 15.73,
+          "pending": 182,
+          "stranded": 0
+        },
+        {
+          "t": 15.98,
+          "pending": 150,
+          "stranded": 0
+        },
+        {
+          "t": 16.24,
+          "pending": 118,
+          "stranded": 0
+        },
+        {
+          "t": 16.5,
+          "pending": 87,
+          "stranded": 0
+        },
+        {
+          "t": 16.75,
+          "pending": 55,
+          "stranded": 0
+        },
+        {
+          "t": 17.01,
+          "pending": 23,
+          "stranded": 0
+        },
+        {
+          "t": 17.27,
+          "pending": 0,
+          "stranded": 0
+        }
+      ]
+    }
+  ]
+}

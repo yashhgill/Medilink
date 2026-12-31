@@ -1,0 +1,56 @@
+{
+  "experiment": "EV7 backup and restore",
+  "runs": [
+    {
+      "run": 1,
+      "rows_before": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "rows_restored": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "identical": true,
+      "staff_can_sign_in": true,
+      "rto_s": 1.02,
+      "rpo_note": "Data age equals the time since the last backup; the nightly timer runs at 02:30."
+    },
+    {
+      "run": 2,
+      "rows_before": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "rows_restored": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "identical": true,
+      "staff_can_sign_in": true,
+      "rto_s": 0.92,
+      "rpo_note": "Data age equals the time since the last backup; the nightly timer runs at 02:30."
+    },
+    {
+      "run": 3,
+      "rows_before": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "rows_restored": {
+        "users": 104,
+        "appointments": 0,
+        "pharmacy_inventory": 17
+      },
+      "identical": true,
+      "staff_can_sign_in": true,
+      "rto_s": 1.07,
+      "rpo_note": "Data age equals the time since the last backup; the nightly timer runs at 02:30."
+    }
+  ]
+}

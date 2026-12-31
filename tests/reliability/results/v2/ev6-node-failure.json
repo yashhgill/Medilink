@@ -1,0 +1,80 @@
+{
+  "experiment": "EV6 induced clinic node failure",
+  "runs": [
+    {
+      "run": 1,
+      "visits_acknowledged": 78,
+      "requests": 80,
+      "failed_requests": 2,
+      "failed_pct": 2.5,
+      "recovery_s": 0.62,
+      "acknowledged_lost_locally": 0,
+      "acknowledged_missing_in_cloud": 0,
+      "failed_before_kill": 0,
+      "failed_after_recovery": 0,
+      "failure_kinds": [
+        "ConnectError"
+      ]
+    },
+    {
+      "run": 2,
+      "visits_acknowledged": 78,
+      "requests": 80,
+      "failed_requests": 2,
+      "failed_pct": 2.5,
+      "recovery_s": 0.63,
+      "acknowledged_lost_locally": 0,
+      "acknowledged_missing_in_cloud": 0,
+      "failed_before_kill": 0,
+      "failed_after_recovery": 0,
+      "failure_kinds": [
+        "ConnectError"
+      ]
+    },
+    {
+      "run": 3,
+      "visits_acknowledged": 78,
+      "requests": 80,
+      "failed_requests": 2,
+      "failed_pct": 2.5,
+      "recovery_s": 0.64,
+      "acknowledged_lost_locally": 0,
+      "acknowledged_missing_in_cloud": 0,
+      "failed_before_kill": 0,
+      "failed_after_recovery": 0,
+      "failure_kinds": [
+        "ConnectError"
+      ]
+    },
+    {
+      "run": 4,
+      "visits_acknowledged": 78,
+      "requests": 80,
+      "failed_requests": 2,
+      "failed_pct": 2.5,
+      "recovery_s": 0.64,
+      "acknowledged_lost_locally": 0,
+      "acknowledged_missing_in_cloud": 0,
+      "failed_before_kill": 0,
+      "failed_after_recovery": 0,
+      "failure_kinds": [
+        "ConnectError"
+      ]
+    },
+    {
+      "run": 5,
+      "visits_acknowledged": 78,
+      "requests": 80,
+      "failed_requests": 2,
+      "failed_pct": 2.5,
+      "recovery_s": 0.63,
+      "acknowledged_lost_locally": 0,
+      "acknowledged_missing_in_cloud": 0,
+      "failed_before_kill": 0,
+      "failed_after_recovery": 0,
+      "failure_kinds": [
+        "ConnectError"
+      ]
+    }
+  ]
+}

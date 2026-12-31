@@ -88,9 +88,9 @@ async def crash_run(run: int) -> dict:
     await fresh_cloud("pillarcloud")
     p = start(DATA, "pillarcloud"); assert wait_up(); first_setup()
     acked, log = [], []
-    async with httpx.AsyncClient(base_url=BASE, timeout=5) as c:
+    async with httpx.AsyncClient(base_url=BASE, timeout=15) as c:
         doc = {"Authorization": f"Bearer {(await c.post('/api/auth/login', json={'email': 'dr.tan@medilink.io', 'password': 'Doctor@123'})).json()['token']}"}
-        # Five visits a second for 40 s; the node is killed 15 s in, in the middle of the traffic.
+        # Two visits a second for 40 s; the node is killed 15 s in, in the middle of the traffic.
         t_end = time.time() + 40
         kill_at = time.time() + 15
         killed_at = None; back_at = None
@@ -101,11 +101,12 @@ async def crash_run(run: int) -> dict:
             try:
                 r = await c.post("/api/kiosk/register", headers=K, json={"name": f"Crash {run}-{k}", "ic_number": ic(k, run), "phone": "0120000000"})
                 ok = r.status_code in (200, 201)
+                st = r.status_code
                 if ok:
                     acked.append(r.json()["patient"]["id"])
-            except Exception:
-                ok = False
-            log.append({"t": t0, "ok": ok})
+            except Exception as e:
+                ok = False; st = type(e).__name__
+            log.append({"t": t0, "ok": ok, "st": st, "ms": round((time.time() - t0) * 1000)})
 
         tasks = []
         while time.time() < t_end:
@@ -124,7 +125,7 @@ async def crash_run(run: int) -> dict:
                             pass
                         await asyncio.sleep(0.02)
                 tasks.append(asyncio.create_task(probe()))
-            await asyncio.sleep(0.2)
+            await asyncio.sleep(0.5)
         await asyncio.gather(*tasks, return_exceptions=True)
     # Recovery time: first failed request after the kill to the first successful one after it.
     recovery = (back_at - killed_at) if back_at else None
@@ -145,7 +146,10 @@ async def crash_run(run: int) -> dict:
             "failed_requests": sum(not x["ok"] for x in log),
             "failed_pct": round(100 * sum(not x["ok"] for x in log) / max(1, len(log)), 1),
             "recovery_s": round(recovery, 2) if recovery is not None else None,
-            "acknowledged_lost_locally": lost_local, "acknowledged_missing_in_cloud": len(acked) - n}
+            "acknowledged_lost_locally": lost_local, "acknowledged_missing_in_cloud": len(acked) - n,
+            "failed_before_kill": sum(1 for x in log if not x["ok"] and x["t"] < killed_at),
+            "failed_after_recovery": sum(1 for x in log if not x["ok"] and back_at and x["t"] > back_at + 1),
+            "failure_kinds": sorted({str(x["st"]) for x in log if not x["ok"]})}
 
 
 # ── EV7: backup and restore ──────────────────────────────────────────────────

@@ -1,0 +1,79 @@
+{
+  "experiment": "E1",
+  "label": "cloud-only-r1",
+  "outage_mode": "blackhole",
+  "outage_s": 60.0,
+  "rate_visits_per_s": 1.0,
+  "phases": {
+    "before": {
+      "requests": 120,
+      "succeeded": 120,
+      "availability_pct": 100.0,
+      "p50_ms": 158.1,
+      "p95_ms": 461.3,
+      "max_ms": 476.4
+    },
+    "during": {
+      "requests": 120,
+      "succeeded": 11,
+      "availability_pct": 9.17,
+      "p50_ms": 23165.6,
+      "p95_ms": 29100.1,
+      "max_ms": 29276.3
+    },
+    "after": {
+      "requests": 142,
+      "succeeded": 139,
+      "availability_pct": 97.89,
+      "p50_ms": 1925.6,
+      "p95_ms": 23004.6,
+      "max_ms": 29867.2
+    }
+  },
+  "downtime_s": 93.08,
+  "by_op_during": {
+    "checkin": {
+      "requests": 0,
+      "succeeded": 0,
+      "availability_pct": null,
+      "p50_ms": null,
+      "p95_ms": null,
+      "max_ms": null
+    },
+    "read_queue": {
+      "requests": 60,
+      "succeeded": 0,
+      "availability_pct": 0.0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "max_ms": null
+    },
+    "record": {
+      "requests": 0,
+      "succeeded": 0,
+      "availability_pct": null,
+      "p50_ms": null,
+      "p95_ms": null,
+      "max_ms": null
+    },
+    "register": {
+      "requests": 60,
+      "succeeded": 11,
+      "availability_pct": 18.33,
+      "p50_ms": 23165.6,
+      "p95_ms": 29100.1,
+      "max_ms": 29276.3
+    }
+  },
+  "events": [
+    {
+      "t": 1798683522.4154248,
+      "event": "link blackhole"
+    },
+    {
+      "t": 1798683582.4290993,
+      "event": "link up"
+    }
+  ],
+  "t_start": 1798683492.4131794
+}

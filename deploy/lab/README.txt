@@ -48,6 +48,28 @@ SIGN-IN (same at every clinic)
     Kiosk        http://localhost:<port>/kiosk  (no sign-in)
 
 
+DEMO SCRIPT (about 6 minutes)
+-----------------------------
+1. Clinic 1 (PC 1): open http://localhost:8001/kiosk, register a new
+   patient with a made-up IC number, check in with a symptom.
+   Sign in as the doctor, open the patient, record a diagnosis and an
+   allergy, and save.
+2. Clinic 3 (laptop): open http://localhost:8003/kiosk and register the
+   SAME IC number. Note the 6-digit activation code on the slip it shows.
+   Sign in as the doctor and open the patient: "records exist at
+   Klinik Melaka" appears, locked. Click "Request patient consent"; a code
+   appears.
+3. Patient: on the laptop open http://localhost:8003/activate, enter the
+   IC number and the activation code, choose a password. In the patient
+   home, enter that code to approve the request.
+4. Clinic 3 doctor: refresh. The record from Klinik Melaka opens.
+5. Clinic 2 (PC 2): register the same IC at its kiosk and open the
+   patient as the doctor. Records exist, but stay locked: no consent.
+6. Unplug PC 1's network (or turn off its Wi-Fi). Keep registering and
+   treating patients: everything still works. Open Monitoring to see the
+   queue grow. Reconnect: the queue drains to zero by itself.
+
+
 IF SOMETHING GOES WRONG
 -----------------------
 - "Address already in use": that clinic is already running on this PC.

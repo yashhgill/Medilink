@@ -1,0 +1,815 @@
+{
+  "experiment": "E3",
+  "label": "local-first",
+  "injected_latency_ms": 0,
+  "n": 200,
+  "replicated": 200,
+  "p50_ms": 11.2,
+  "p90_ms": 11.7,
+  "p95_ms": 11.8,
+  "p99_ms": 14.0,
+  "mean_ms": 11.5,
+  "max_ms": 33.3,
+  "samples": [
+    {
+      "record": "7d2a3606-b210-446b-97e2-f19f9d3f55f2",
+      "ms": 13.9
+    },
+    {
+      "record": "c64c870c-3015-44b7-a07a-3ee7d39d8aa9",
+      "ms": 11.9
+    },
+    {
+      "record": "227686ca-df78-4a76-a226-53e350f96ca4",
+      "ms": 11.5
+    },
+    {
+      "record": "69efac3a-334a-47df-b2e1-dac87f01de3a",
+      "ms": 11.5
+    },
+    {
+      "record": "f8cfef3f-07c3-4218-b88b-444dff86d0e6",
+      "ms": 11.1
+    },
+    {
+      "record": "b8723a99-e66d-421c-aa6e-d73a5a731640",
+      "ms": 11.2
+    },
+    {
+      "record": "b2b1c588-cfbb-4906-91d5-baa7d7653912",
+      "ms": 11.0
+    },
+    {
+      "record": "b11de609-3689-48a2-9391-cdeae712c0c9",
+      "ms": 11.4
+    },
+    {
+      "record": "e8910b2c-defa-4099-b123-f60e65d72a7b",
+      "ms": 11.0
+    },
+    {
+      "record": "ef8c9581-d689-4437-9fed-c2c4be9edf2c",
+      "ms": 11.6
+    },
+    {
+      "record": "27d2fe4a-ffb7-4644-b08e-4757079f7cf0",
+      "ms": 11.0
+    },
+    {
+      "record": "eb4513d0-2b91-4e98-aa75-a85652aec508",
+      "ms": 11.1
+    },
+    {
+      "record": "47865836-3cb8-48d9-8176-a95889ee23a3",
+      "ms": 11.3
+    },
+    {
+      "record": "bb8b10e3-a42a-4b2a-a314-36f15dd0fa1a",
+      "ms": 11.8
+    },
+    {
+      "record": "b74e5da2-f6c4-4ee0-a071-77231a95fe41",
+      "ms": 11.3
+    },
+    {
+      "record": "7ba638cd-33cf-4a3d-ba4b-4875221a2c20",
+      "ms": 11.1
+    },
+    {
+      "record": "10f62b03-0ef7-4edd-98c9-f9e88013acc5",
+      "ms": 11.2
+    },
+    {
+      "record": "97620e23-78a9-4760-8b1a-e9201c970b38",
+      "ms": 10.9
+    },
+    {
+      "record": "2a115bda-f2dc-4d48-bfff-df1ea006489a",
+      "ms": 11.2
+    },
+    {
+      "record": "3ac65e8f-1aa3-43eb-a1ef-29874a592b7d",
+      "ms": 11.4
+    },
+    {
+      "record": "984705db-11cc-42b0-af21-93f888dd000a",
+      "ms": 13.2
+    },
+    {
+      "record": "3f272fbc-a144-49bd-836c-ef64c1d8b551",
+      "ms": 11.2
+    },
+    {
+      "record": "9f47b19b-9d5c-4273-8e6b-61282cb93c3f",
+      "ms": 11.3
+    },
+    {
+      "record": "e684f550-3fa6-41b0-bdc7-af88ad6851a7",
+      "ms": 11.7
+    },
+    {
+      "record": "cc85c62f-a491-47f5-b265-eebd58a0ed89",
+      "ms": 11.5
+    },
+    {
+      "record": "c2ef3519-ecf0-4f69-8992-5f2d06586526",
+      "ms": 11.5
+    },
+    {
+      "record": "3327b184-9331-4649-a1dd-39d3c130f8e3",
+      "ms": 11.4
+    },
+    {
+      "record": "bac3cdb0-626c-4801-861f-d8047a4d5c26",
+      "ms": 11.2
+    },
+    {
+      "record": "669e04a6-6d3c-4e41-8419-fd03d45c6636",
+      "ms": 11.5
+    },
+    {
+      "record": "93dc3441-51a8-48db-b3ab-e24dd2d5164a",
+      "ms": 11.1
+    },
+    {
+      "record": "df354918-454a-4740-943b-14819f8804c4",
+      "ms": 11.0
+    },
+    {
+      "record": "e87b6968-1083-42ab-8d85-93c6a2f8d979",
+      "ms": 11.7
+    },
+    {
+      "record": "6208d726-9b0b-44b9-ae9d-b95f7de01b63",
+      "ms": 11.4
+    },
+    {
+      "record": "cd975b07-127b-4c0a-88bd-67670923f517",
+      "ms": 11.4
+    },
+    {
+      "record": "14f4f9a0-94de-499b-b4a4-9ffec303d10a",
+      "ms": 33.3
+    },
+    {
+      "record": "7b6b1aa0-ac7a-4bd5-8b1c-77357f4f7a71",
+      "ms": 11.2
+    },
+    {
+      "record": "9caa430e-f71e-42eb-bcc0-5a7362672a58",
+      "ms": 11.3
+    },
+    {
+      "record": "51e59d01-9fe2-48b2-bdfc-71037fbac7ed",
+      "ms": 11.2
+    },
+    {
+      "record": "6c919b81-3efb-4603-b44e-93379fee36ed",
+      "ms": 11.3
+    },
+    {
+      "record": "26a709a9-99c5-4e2d-99ef-affb960e87d1",
+      "ms": 11.4
+    },
+    {
+      "record": "4c4ac406-a355-43ee-94c0-0280bd6275aa",
+      "ms": 11.1
+    },
+    {
+      "record": "2a078f5a-57ff-4b03-b7a1-b3483797340d",
+      "ms": 11.4
+    },
+    {
+      "record": "67de9f42-5035-4fcf-b138-9cfdf6f22aa0",
+      "ms": 11.2
+    },
+    {
+      "record": "f229a7d2-9a8c-456c-ba4e-43322ee46d92",
+      "ms": 11.0
+    },
+    {
+      "record": "e17a6a92-56d7-40a6-a22b-c05eec43a53c",
+      "ms": 11.3
+    },
+    {
+      "record": "c66aef95-88a6-4128-b3c2-6ed846d4624c",
+      "ms": 11.1
+    },
+    {
+      "record": "32a0ccad-5bb8-4024-9fe0-ca33d3275943",
+      "ms": 11.0
+    },
+    {
+      "record": "5aae6aed-dbb6-4206-bbac-1d63582078a2",
+      "ms": 11.5
+    },
+    {
+      "record": "d5efb678-7420-466e-95a7-8492371496f5",
+      "ms": 11.0
+    },
+    {
+      "record": "5f6b0169-22b5-43d6-a40d-d56bf95acd20",
+      "ms": 11.1
+    },
+    {
+      "record": "ad487f03-027a-42bc-9dba-30c7dc7404c7",
+      "ms": 11.1
+    },
+    {
+      "record": "45b73241-db98-41de-98e2-879c1cb2f485",
+      "ms": 11.0
+    },
+    {
+      "record": "7f7e8755-8f31-4ca9-8be9-366d4f7a7c8e",
+      "ms": 11.0
+    },
+    {
+      "record": "e2eb3de2-03e8-4aa5-aa15-80792bc73981",
+      "ms": 11.0
+    },
+    {
+      "record": "4f5f002a-2e11-45ba-baed-d7eea82275d0",
+      "ms": 10.9
+    },
+    {
+      "record": "bb4a6d00-56f3-40ca-aa0b-c584a8b4b282",
+      "ms": 12.8
+    },
+    {
+      "record": "0f231331-bfb6-41bb-94dd-577c6b9b3159",
+      "ms": 11.2
+    },
+    {
+      "record": "53799191-da8e-4148-a91a-695b01623fbc",
+      "ms": 11.0
+    },
+    {
+      "record": "def33eea-edec-4587-9e80-b4e9664a8fdc",
+      "ms": 11.1
+    },
+    {
+      "record": "60d8bfa3-bcee-408b-8e66-81a68cf7f277",
+      "ms": 11.0
+    },
+    {
+      "record": "b4f39235-9a67-4fe6-9b4d-1cc3a0bf3990",
+      "ms": 11.2
+    },
+    {
+      "record": "b0f26373-434b-4eed-b4dc-e919609895df",
+      "ms": 11.5
+    },
+    {
+      "record": "04e024ee-b037-4540-a471-4d17bd13efac",
+      "ms": 11.6
+    },
+    {
+      "record": "1d8c7609-a82b-4970-97e9-e808c11f923f",
+      "ms": 11.4
+    },
+    {
+      "record": "b8eb02df-e6ee-4d3b-9d5f-525bbc9bed94",
+      "ms": 11.2
+    },
+    {
+      "record": "cdce3237-cd97-449f-a503-ffa0b32ec674",
+      "ms": 11.1
+    },
+    {
+      "record": "c75ef176-a1ab-42cf-b84c-9e585850e2b9",
+      "ms": 11.3
+    },
+    {
+      "record": "11546b5b-a235-40b2-853e-2176aca498da",
+      "ms": 10.9
+    },
+    {
+      "record": "3d7668cc-6640-477f-8bd7-b6fbed69601c",
+      "ms": 11.5
+    },
+    {
+      "record": "a079324d-f8c3-4255-abd9-59a86f998a8e",
+      "ms": 11.6
+    },
+    {
+      "record": "db4bd398-5217-447b-ae53-a3b3eeabebd2",
+      "ms": 11.1
+    },
+    {
+      "record": "2dd7434f-cf20-4039-a6a8-1db62679fc96",
+      "ms": 11.2
+    },
+    {
+      "record": "320c345e-d19a-4d5a-8f4e-1dba752679b0",
+      "ms": 11.0
+    },
+    {
+      "record": "194d9996-7260-433f-ab8f-8f3e755cb500",
+      "ms": 11.4
+    },
+    {
+      "record": "2dd39f02-9152-46e6-9d87-1a98517ff35d",
+      "ms": 10.9
+    },
+    {
+      "record": "bb141c58-d7ad-427b-9659-6a59b182e4b5",
+      "ms": 11.3
+    },
+    {
+      "record": "3d7f03c4-e37b-43a0-bc8f-63a9b3b77f01",
+      "ms": 11.0
+    },
+    {
+      "record": "609cc239-b7b8-408d-a1b6-da6e694d4736",
+      "ms": 11.5
+    },
+    {
+      "record": "a4496100-724b-4777-aec7-8ff14b7ada23",
+      "ms": 11.1
+    },
+    {
+      "record": "4e2a2dae-3b03-416f-843a-a78f263f1c2a",
+      "ms": 10.9
+    },
+    {
+      "record": "8c241e5e-1bc7-4598-9463-abb22491276b",
+      "ms": 11.5
+    },
+    {
+      "record": "bf64dd4f-c62f-4416-afab-bb2ff5f6b1d3",
+      "ms": 11.3
+    },
+    {
+      "record": "237eb721-8b44-4ecb-a785-ac50e4fefd81",
+      "ms": 11.4
+    },
+    {
+      "record": "c1f6f96d-0d09-4737-97c3-742932b423c9",
+      "ms": 11.1
+    },
+    {
+      "record": "bec148e4-7cb7-418d-9080-2b170aba9a1d",
+      "ms": 10.9
+    },
+    {
+      "record": "bb883a08-f7e5-4e75-b43b-d17f43b712a0",
+      "ms": 11.3
+    },
+    {
+      "record": "3c422565-4bad-4f7a-9f95-519ef8860064",
+      "ms": 11.2
+    },
+    {
+      "record": "1ea933b4-ed64-445e-8727-3aff33fe45d3",
+      "ms": 11.3
+    },
+    {
+      "record": "bfafac4e-2d9d-4738-bc26-592ff32efb19",
+      "ms": 11.5
+    },
+    {
+      "record": "7135753c-be93-441f-9bff-4fc883cdf9d2",
+      "ms": 11.4
+    },
+    {
+      "record": "3140937b-c30b-4236-8acc-bb104f5e8a82",
+      "ms": 11.5
+    },
+    {
+      "record": "73893e86-7abf-493b-a76a-bc00f95f8f11",
+      "ms": 11.3
+    },
+    {
+      "record": "d2326a36-58b9-4fbe-93f8-3e8034558797",
+      "ms": 11.3
+    },
+    {
+      "record": "fbe8ec04-026d-4d88-a749-f7071e06e009",
+      "ms": 11.2
+    },
+    {
+      "record": "6de362e7-aa1f-4500-9252-39655edd3525",
+      "ms": 11.2
+    },
+    {
+      "record": "b929879c-8d85-4256-8411-2927f97f1630",
+      "ms": 11.6
+    },
+    {
+      "record": "065e24e1-c8a7-44d8-804b-3189551f9c57",
+      "ms": 11.1
+    },
+    {
+      "record": "5d6e5b8b-2559-46dd-aa47-386909affc40",
+      "ms": 11.0
+    },
+    {
+      "record": "e6a92cc3-1ffa-4756-962f-7f193f61c6c1",
+      "ms": 11.3
+    },
+    {
+      "record": "cb2edf91-798d-4650-8929-b89f1f55066c",
+      "ms": 11.2
+    },
+    {
+      "record": "9ffa3259-4067-4f3f-9045-58d0dae41bee",
+      "ms": 10.9
+    },
+    {
+      "record": "1f3dc0a1-d4d3-4e64-a39e-0935cace2c85",
+      "ms": 11.3
+    },
+    {
+      "record": "4c604d7f-aa6c-431a-99ed-5f41764f2618",
+      "ms": 11.7
+    },
+    {
+      "record": "46f67da8-138c-48bb-8c8d-41d80cfa20f6",
+      "ms": 11.4
+    },
+    {
+      "record": "7de8085c-24a8-4280-a91d-0370a0d587ec",
+      "ms": 11.4
+    },
+    {
+      "record": "e7d172d2-a6f5-4053-ba8c-3d9b4521cfb2",
+      "ms": 11.0
+    },
+    {
+      "record": "96cdf35f-580b-42de-8085-17ff96231faf",
+      "ms": 12.0
+    },
+    {
+      "record": "5803f055-f7ae-4940-a3c0-43b4fbcb906e",
+      "ms": 11.7
+    },
+    {
+      "record": "27f9f271-2d1b-4ae3-9ae4-088b35d42d23",
+      "ms": 11.3
+    },
+    {
+      "record": "c277f176-76f1-476b-a74b-528192988040",
+      "ms": 11.2
+    },
+    {
+      "record": "028490f0-455d-4e57-a685-4b3237f88308",
+      "ms": 11.1
+    },
+    {
+      "record": "f19493a4-6f23-449a-b59b-c77a478c4248",
+      "ms": 11.1
+    },
+    {
+      "record": "caf2e894-364a-455e-b16a-426b49929be2",
+      "ms": 11.5
+    },
+    {
+      "record": "f401adcf-723f-4228-bf19-e9a0f4f12ce1",
+      "ms": 22.8
+    },
+    {
+      "record": "d80614fd-6d7f-40a0-b76d-634b66a87f3f",
+      "ms": 11.7
+    },
+    {
+      "record": "6c188a83-4b9c-4eda-9bad-827861c2f826",
+      "ms": 11.3
+    },
+    {
+      "record": "c9235216-399b-4045-9c81-4f864a4683af",
+      "ms": 10.9
+    },
+    {
+      "record": "877b227b-c3a8-42b7-88a6-cdf10d2d7da1",
+      "ms": 10.7
+    },
+    {
+      "record": "119403b9-1e03-48d4-be27-23caff10b85f",
+      "ms": 11.3
+    },
+    {
+      "record": "0297fa9d-ad6e-4a83-ab44-14643fe78ae5",
+      "ms": 11.0
+    },
+    {
+      "record": "ac21d87e-ec63-4957-85d8-be53b839b6fb",
+      "ms": 11.5
+    },
+    {
+      "record": "89a994df-7125-43be-a20e-a88a09b00f99",
+      "ms": 11.7
+    },
+    {
+      "record": "7741c46b-eea6-42ef-a201-1b315c123613",
+      "ms": 11.2
+    },
+    {
+      "record": "18a5ef00-9fe6-4e68-a21c-58c0b7474f86",
+      "ms": 11.1
+    },
+    {
+      "record": "c0f4625c-c7f1-4d5b-860f-06bda92ec7a1",
+      "ms": 11.2
+    },
+    {
+      "record": "418732f0-0621-4fc7-8da9-7f14e7ff71bc",
+      "ms": 11.6
+    },
+    {
+      "record": "c5d88c18-8481-4b90-a55e-b10e92e9fa64",
+      "ms": 11.3
+    },
+    {
+      "record": "48e5693a-a30b-408a-820e-b1e6fea6b1d5",
+      "ms": 11.6
+    },
+    {
+      "record": "f88f0a1e-1400-49ea-a2aa-f16a80be3ade",
+      "ms": 11.3
+    },
+    {
+      "record": "5e55de63-61bb-4625-a7a0-047ca6dd9930",
+      "ms": 11.1
+    },
+    {
+      "record": "442b7e7c-4a64-403f-a1e6-8c27abd5ac4d",
+      "ms": 11.1
+    },
+    {
+      "record": "cb59647c-e5a0-4a36-99b9-746f78da8f4b",
+      "ms": 11.1
+    },
+    {
+      "record": "a35f5fa6-9b3c-4954-ba3e-175c76b08673",
+      "ms": 11.3
+    },
+    {
+      "record": "580f8087-d47f-40d9-bd9c-d535b3e2706c",
+      "ms": 10.9
+    },
+    {
+      "record": "466b050e-1ea7-41f3-a278-815640e2da70",
+      "ms": 11.0
+    },
+    {
+      "record": "5360f269-55b5-41db-bc6d-5eed94bd9005",
+      "ms": 11.0
+    },
+    {
+      "record": "f3e87339-81ee-42d7-a3da-f50b31f8b436",
+      "ms": 11.0
+    },
+    {
+      "record": "60065e0c-0fa2-449e-890f-9ecfeddf28d6",
+      "ms": 11.1
+    },
+    {
+      "record": "b3cc9510-625e-4a15-aac6-c663dc8b1f4a",
+      "ms": 11.3
+    },
+    {
+      "record": "aa98bcff-f2aa-4e1b-8473-9dedf32de360",
+      "ms": 11.4
+    },
+    {
+      "record": "7a7d8caf-30a0-42f2-8765-e0b313c40d35",
+      "ms": 11.0
+    },
+    {
+      "record": "3b79f050-c073-4cec-b2fb-15cc9be3d1e2",
+      "ms": 11.1
+    },
+    {
+      "record": "3cd5476d-cf4b-4eb4-a157-817be87e955c",
+      "ms": 11.0
+    },
+    {
+      "record": "ceb751d2-4f90-4935-be89-985f3b6d8380",
+      "ms": 11.5
+    },
+    {
+      "record": "a408abab-562c-4dcc-9951-3b19b6d79453",
+      "ms": 11.3
+    },
+    {
+      "record": "b5269e4e-be8e-4793-af83-fbbf5f1ab9f6",
+      "ms": 11.3
+    },
+    {
+      "record": "ab640894-5ea9-48f6-80eb-048e05ddc6c3",
+      "ms": 11.4
+    },
+    {
+      "record": "8448cf6f-6b9b-4490-9cb6-bbf10307e259",
+      "ms": 11.4
+    },
+    {
+      "record": "315f46c6-070d-4a3e-a8c1-f5598c0ea96a",
+      "ms": 11.2
+    },
+    {
+      "record": "d041bb84-a9e6-49ca-96cf-a1ed867e6d9d",
+      "ms": 11.5
+    },
+    {
+      "record": "3e071ee8-eadf-465b-8083-d1c7fd22bc96",
+      "ms": 11.0
+    },
+    {
+      "record": "db182803-4699-4b99-9313-1188afec9f88",
+      "ms": 11.1
+    },
+    {
+      "record": "770cb808-efe6-4739-88ec-3972693e7bbf",
+      "ms": 11.8
+    },
+    {
+      "record": "a33334c2-7da1-443b-9c27-17c402e5f881",
+      "ms": 11.3
+    },
+    {
+      "record": "c7de7ff1-2080-40b9-aec2-381b48c69ce9",
+      "ms": 11.2
+    },
+    {
+      "record": "3d4ab6d5-1495-44e5-92a3-96dec1e68548",
+      "ms": 11.5
+    },
+    {
+      "record": "e4175f3e-ee11-4c72-b24c-ad8e498c46df",
+      "ms": 11.1
+    },
+    {
+      "record": "87831a2c-e283-4014-ac61-e915be7678d6",
+      "ms": 11.2
+    },
+    {
+      "record": "2267cac2-9955-4d7e-a2f0-4405e8eb928f",
+      "ms": 11.0
+    },
+    {
+      "record": "167e87ce-ceb3-4aaa-9110-bca3bc0bfb9e",
+      "ms": 11.1
+    },
+    {
+      "record": "9d26c6f1-b9c8-432b-89d6-54513dc15ef1",
+      "ms": 11.0
+    },
+    {
+      "record": "41b7d66c-4dd1-4891-bdf4-4479ca5b250e",
+      "ms": 11.2
+    },
+    {
+      "record": "7ccab3ff-365e-4baa-ae89-fc2ca0d9c877",
+      "ms": 11.0
+    },
+    {
+      "record": "734f70f9-aad4-44ce-9abd-d9b44afc7053",
+      "ms": 11.5
+    },
+    {
+      "record": "825a4cd4-d709-483c-9a22-90a8650bab40",
+      "ms": 11.3
+    },
+    {
+      "record": "84039f38-21c8-4abb-ae46-33722d19b23c",
+      "ms": 11.2
+    },
+    {
+      "record": "23378f1d-4cc6-42cf-aac5-80c95b5e0918",
+      "ms": 11.3
+    },
+    {
+      "record": "3b4fca1d-7a97-4426-b703-5a02c9804597",
+      "ms": 11.1
+    },
+    {
+      "record": "b1cc8cfc-fbeb-4368-885e-c441a1aa3e96",
+      "ms": 11.1
+    },
+    {
+      "record": "7b37a34a-5801-4a02-9066-43fa2a0f24fc",
+      "ms": 10.8
+    },
+    {
+      "record": "826c4edf-f6d2-4099-82fa-bc3bba78aea1",
+      "ms": 11.1
+    },
+    {
+      "record": "97b2e73f-24cc-4539-8714-dc0e6a84e98b",
+      "ms": 11.1
+    },
+    {
+      "record": "f39b1481-9a96-4b82-bf73-fb92b581797c",
+      "ms": 11.0
+    },
+    {
+      "record": "0618b5ae-3cd1-4c04-9d2d-8cc1de5eccba",
+      "ms": 11.2
+    },
+    {
+      "record": "bac35f26-da4d-4279-ab11-bb524f88756e",
+      "ms": 12.6
+    },
+    {
+      "record": "02c8a40f-9370-4763-b8ac-70926cb50a50",
+      "ms": 11.6
+    },
+    {
+      "record": "b2c3886b-1b38-429f-9d19-52f478e224fb",
+      "ms": 11.3
+    },
+    {
+      "record": "bdee77a9-ec70-48ea-bbd6-bbc2ab8c9b8d",
+      "ms": 11.0
+    },
+    {
+      "record": "c79f45af-0c91-47d9-b23f-ff917b12e7fc",
+      "ms": 11.1
+    },
+    {
+      "record": "95659bd4-90f9-4656-a5d9-b504015f8441",
+      "ms": 11.3
+    },
+    {
+      "record": "cfd0e788-486d-41a0-855c-851ad47ad082",
+      "ms": 11.2
+    },
+    {
+      "record": "f4b40ec5-1659-4d74-bb8e-a63d30e681eb",
+      "ms": 11.7
+    },
+    {
+      "record": "2822ee25-2865-4f3a-8d43-ef88f755e383",
+      "ms": 11.5
+    },
+    {
+      "record": "51833e11-35e2-401b-96d4-211b16e9fa0d",
+      "ms": 11.1
+    },
+    {
+      "record": "4ba90bd5-e45a-407d-8e59-86fa212b84dd",
+      "ms": 11.8
+    },
+    {
+      "record": "7b7178c0-a3b0-4104-93fd-422f8a637d05",
+      "ms": 11.4
+    },
+    {
+      "record": "7629ce7b-22c3-4fe4-b3ff-1900ab898193",
+      "ms": 11.3
+    },
+    {
+      "record": "e0ca96a3-2790-4844-a945-df57e34c084f",
+      "ms": 11.5
+    },
+    {
+      "record": "f3c3d7b9-4a88-4dfe-83e8-e7b7a6e0ca66",
+      "ms": 11.7
+    },
+    {
+      "record": "969629bd-4355-4d75-b5bc-cce5b4a90833",
+      "ms": 11.4
+    },
+    {
+      "record": "a28b6f6e-2467-4fa7-8a2b-641b8ed5410f",
+      "ms": 11.1
+    },
+    {
+      "record": "1e1be467-1a8b-4762-9947-009a3b682ce2",
+      "ms": 11.2
+    },
+    {
+      "record": "a3c0a66a-e64f-49bf-b112-177856506e34",
+      "ms": 11.9
+    },
+    {
+      "record": "feca6ac7-f43a-466b-b507-18f21a0bf1f6",
+      "ms": 11.4
+    },
+    {
+      "record": "c729bb66-6238-400b-ba87-454686849275",
+      "ms": 11.9
+    },
+    {
+      "record": "a0afc83c-5362-4b8a-b519-2c46a30235b7",
+      "ms": 11.6
+    },
+    {
+      "record": "4c0c6771-f456-4ba9-ad20-91619fde7dbb",
+      "ms": 11.6
+    },
+    {
+      "record": "704b2202-a2dd-45e5-9ede-84451fb769f6",
+      "ms": 11.0
+    },
+    {
+      "record": "1a33783b-0f79-4be1-94fb-7504bf2570aa",
+      "ms": 11.2
+    },
+    {
+      "record": "1e5ff496-45a5-4620-a700-a01635ae0204",
+      "ms": 11.0
+    }
+  ]
+}
