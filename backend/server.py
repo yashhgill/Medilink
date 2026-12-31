@@ -2524,6 +2524,16 @@ async def patient_records(patient_id: str, u=Depends(current_user), request: Req
         result.append(rec)
     for r in external_rows:
         rec = dict(r)
+        # A record released by the cloud's records_with_consent() function comes back
+        # with its JSON columns as text; the interface expects lists and objects.
+        for k in ("prescriptions", "vitals", "triage_red_flags", "attachment_ids"):
+            if isinstance(rec.get(k), str):
+                try:
+                    rec[k] = json.loads(rec[k])
+                except ValueError:
+                    rec[k] = None
+        if rec.get("prescriptions") is not None and not isinstance(rec["prescriptions"], list):
+            rec["prescriptions"] = []
         rec["external"] = True
         rec["attachments"] = []   # files stay at their origin facility (local-first)
         if _consented:
