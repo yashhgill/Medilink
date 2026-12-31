@@ -8,3 +8,4 @@ backend/static/
 tests/e2e/shots/
 tests/e2e/node_modules
 *.log
+tests/reliability/data/
